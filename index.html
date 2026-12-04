@@ -6,31 +6,31 @@
   <title>Transfection Master Mix &amp; PowerPoint Calculator</title>
   <style>
     /* ========================================================================
-       Catppuccin Macchiato Dark Workbench + Crisp White PowerPoint Preview
+       Viridis + Okabe-Ito CVD-Safe Dark Workbench + Crisp White PowerPoint Preview
        Zero External Dependencies - 100% Offline file:// Capable
        ======================================================================== */
     :root {
-      --ctp-base: #24273a;
-      --ctp-mantle: #1e2030;
-      --ctp-crust: #181926;
-      --ctp-surface0: #363a4f;
-      --ctp-surface1: #494d64;
-      --ctp-surface2: #5b6078;
-      --ctp-overlay0: #6e738d;
-      --ctp-overlay1: #8087a2;
-      --ctp-subtext0: #a5adcb;
-      --ctp-subtext1: #b8c0e0;
-      --ctp-text: #cad3f5;
-      --ctp-lavender: #b7bdf8;
-      --ctp-blue: #8aadf4;
-      --ctp-sapphire: #7dc4e4;
-      --ctp-teal: #8bd5ca;
-      --ctp-green: #a6da95;
-      --ctp-yellow: #eed49f;
-      --ctp-peach: #f5a97f;
-      --ctp-maroon: #ee99a0;
-      --ctp-red: #ed8796;
-      --ctp-mauve: #c6a0f6;
+      --ctp-base: #1D2333;
+      --ctp-mantle: #171C2A;
+      --ctp-crust: #111521;
+      --ctp-surface0: #283146;
+      --ctp-surface1: #3B4763;
+      --ctp-surface2: #4E5E80;
+      --ctp-overlay0: #8594B3;
+      --ctp-overlay1: #9AA8C7;
+      --ctp-subtext0: #B4C0D8;
+      --ctp-subtext1: #D1DAF0;
+      --ctp-text: #ECF1FC;
+      --ctp-lavender: #A5C8FF;
+      --ctp-blue: #56B4E9;
+      --ctp-sapphire: #7CCBF5;
+      --ctp-teal: #44D4C0;
+      --ctp-green: #56B4E9;
+      --ctp-yellow: #F5C73B;
+      --ctp-peach: #F5B82E;
+      --ctp-maroon: #FF8DA6;
+      --ctp-red: #FF6E88;
+      --ctp-mauve: #E08FC0;
 
       --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -84,7 +84,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background-color: rgba(30, 32, 48, 0.96);
+      background-color: rgba(23, 28, 42, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--ctp-surface0);
       padding: 10px 20px;
@@ -140,8 +140,8 @@
       gap: 5px;
       padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(166, 218, 149, 0.14);
-      border: 1px solid rgba(166, 218, 149, 0.35);
+      background: rgba(86, 180, 233, 0.14);
+      border: 1px solid rgba(86, 180, 233, 0.42);
       color: var(--ctp-green);
       font-size: 11px;
       font-weight: 600;
@@ -226,22 +226,22 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, var(--ctp-mauve), #a981ec);
+      background: linear-gradient(135deg, var(--ctp-mauve), #C874AB);
       color: var(--ctp-crust);
       font-weight: 700;
-      box-shadow: 0 2px 8px rgba(198, 160, 246, 0.22);
+      box-shadow: 0 2px 8px rgba(224, 143, 192, 0.26);
     }
     .btn-primary:hover {
-      background: linear-gradient(135deg, #d7b8ff, var(--ctp-mauve));
+      background: linear-gradient(135deg, #EEA8D3, var(--ctp-mauve));
     }
 
     .btn-teal {
-      background: linear-gradient(135deg, var(--ctp-teal), #6bc4b8);
+      background: linear-gradient(135deg, var(--ctp-teal), #2CB5A2);
       color: var(--ctp-crust);
       font-weight: 700;
     }
     .btn-teal:hover {
-      background: linear-gradient(135deg, #a6e4dc, var(--ctp-teal));
+      background: linear-gradient(135deg, #6FE3D3, var(--ctp-teal));
     }
 
     .btn-blue {
@@ -279,13 +279,13 @@
     .btn-tpl.active {
       background: var(--ctp-surface1);
       color: var(--ctp-teal);
-      border-color: rgba(139, 213, 202, 0.35);
+      border-color: rgba(68, 212, 192, 0.42);
     }
 
     .btn-danger {
-      background-color: rgba(237, 135, 150, 0.14);
+      background-color: rgba(255, 110, 136, 0.14);
       color: var(--ctp-red);
-      border-color: rgba(237, 135, 150, 0.32);
+      border-color: rgba(255, 110, 136, 0.42);
     }
     .btn-danger:hover {
       background-color: var(--ctp-red);
@@ -355,20 +355,20 @@
     }
 
     .pill-teal {
-      background: rgba(139, 213, 202, 0.13);
-      border-color: rgba(139, 213, 202, 0.38);
+      background: rgba(68, 212, 192, 0.14);
+      border-color: rgba(68, 212, 192, 0.42);
       color: var(--ctp-teal);
     }
 
     .pill-mauve {
-      background: rgba(198, 160, 246, 0.14);
-      border-color: rgba(198, 160, 246, 0.38);
+      background: rgba(224, 143, 192, 0.15);
+      border-color: rgba(224, 143, 192, 0.42);
       color: var(--ctp-mauve);
     }
 
     .pill-amber {
-      background: rgba(238, 212, 159, 0.14);
-      border-color: rgba(238, 212, 159, 0.35);
+      background: rgba(245, 184, 46, 0.15);
+      border-color: rgba(245, 184, 46, 0.42);
       color: var(--ctp-yellow);
     }
 
@@ -382,7 +382,7 @@
     }
 
     .params-group {
-      background: rgba(24, 25, 38, 0.55);
+      background: rgba(17, 21, 33, 0.55);
       border: 1px solid var(--ctp-surface0);
       border-radius: var(--radius-md);
       padding: 10px 12px;
@@ -448,7 +448,7 @@
     details.adv-details {
       border: 1px solid var(--ctp-surface0);
       border-radius: var(--radius-md);
-      background: rgba(24, 25, 38, 0.45);
+      background: rgba(17, 21, 33, 0.45);
       padding: 8px 12px;
     }
     details.adv-details > summary {
@@ -477,7 +477,7 @@
       position: fixed;
       inset: 0;
       z-index: 250;
-      background: rgba(24, 25, 38, 0.84);
+      background: rgba(17, 21, 33, 0.84);
       backdrop-filter: blur(4px);
       display: none;
       align-items: center;
@@ -694,7 +694,7 @@
       color: var(--ctp-teal);
     }
     .combo-option.selected {
-      background: rgba(139, 213, 202, 0.14);
+      background: rgba(68, 212, 192, 0.14);
       color: var(--ctp-teal);
       font-weight: 700;
     }
@@ -780,7 +780,7 @@
       background: var(--ctp-crust);
       border-color: var(--ctp-teal);
       color: var(--ctp-text);
-      box-shadow: 0 0 0 1px rgba(139, 213, 202, 0.25);
+      box-shadow: 0 0 0 1px rgba(68, 212, 192, 0.35);
     }
 
     .chip-main-btn {
@@ -878,20 +878,23 @@
 
     .data-table tbody td {
       padding: 7px 8px;
-      border-bottom: 1px solid rgba(73, 77, 100, 0.45);
+      border-bottom: 1px solid rgba(59, 71, 99, 0.55);
       vertical-align: top;
     }
 
     .data-table tbody tr:nth-child(even) td {
-      background: rgba(24, 25, 38, 0.25);
+      background: rgba(17, 21, 33, 0.25);
     }
 
     .data-table tbody tr:hover td {
-      background: rgba(138, 173, 244, 0.06);
+      background: rgba(86, 180, 233, 0.08);
     }
 
     .data-table tbody tr.row-error td {
-      background: rgba(237, 135, 150, 0.09);
+      background: rgba(255, 110, 136, 0.10);
+    }
+    .data-table tbody tr.row-error td:first-child {
+      box-shadow: inset 3px 0 0 var(--ctp-red);
     }
 
     .th-sub {
@@ -959,14 +962,18 @@
       margin-top: 3px;
       border: 1px solid var(--ctp-surface1);
       border-radius: 4px;
-      padding: 1px 4px;
+      padding: 1px 6px;
       font-size: 9.5px;
       font-weight: 700;
       cursor: pointer;
       font-family: var(--font-mono);
       background: var(--ctp-surface0);
       color: var(--ctp-subtext0);
-      max-width: 98px;
+      width: auto;
+      min-width: fit-content;
+      max-width: none;
+      field-sizing: content;
+      white-space: nowrap;
       outline: none;
     }
     .dilution-select:hover,
@@ -975,13 +982,16 @@
       color: var(--ctp-text);
     }
     .dilution-select.auto-dil {
-      background: rgba(245, 169, 127, 0.16);
-      border-color: rgba(245, 169, 127, 0.4);
+      background: rgba(245, 184, 46, 0.16);
+      border-color: rgba(245, 184, 46, 0.48);
+      border-style: dashed;
       color: var(--ctp-peach);
     }
     .dilution-select.forced {
-      background: rgba(198, 160, 246, 0.18);
-      border-color: rgba(198, 160, 246, 0.45);
+      background: rgba(224, 143, 192, 0.18);
+      border-color: rgba(224, 143, 192, 0.5);
+      border-width: 1.5px;
+      border-style: solid;
       color: var(--ctp-mauve);
     }
     .prep-step-line {
@@ -997,8 +1007,8 @@
       border-radius: 4px;
       font-size: 9.5px;
       font-weight: 700;
-      background: rgba(139, 213, 202, 0.16);
-      border: 1px solid rgba(139, 213, 202, 0.38);
+      background: rgba(68, 212, 192, 0.16);
+      border: 1px solid rgba(68, 212, 192, 0.42);
       color: var(--ctp-teal);
       margin-right: 4px;
     }
@@ -1015,27 +1025,29 @@
       margin-bottom: 3px;
     }
     .val-badge.ok {
-      background: rgba(166, 218, 149, 0.14);
+      background: rgba(86, 180, 233, 0.14);
       color: var(--ctp-green);
-      border: 1px solid rgba(166, 218, 149, 0.35);
+      border: 1px solid rgba(86, 180, 233, 0.42);
     }
     .val-badge.warning {
-      background: rgba(245, 169, 127, 0.14);
+      background: rgba(245, 184, 46, 0.14);
       color: var(--ctp-peach);
-      border: 1px solid rgba(245, 169, 127, 0.35);
+      border: 1px dashed rgba(245, 184, 46, 0.48);
+      border-left: 3px solid var(--ctp-peach);
     }
     .val-badge.error {
-      background: rgba(237, 135, 150, 0.16);
+      background: rgba(255, 110, 136, 0.16);
       color: var(--ctp-red);
-      border: 1px solid rgba(237, 135, 150, 0.4);
+      border: 1.5px solid rgba(255, 110, 136, 0.5);
+      border-left: 4px solid var(--ctp-red);
     }
 
     .prep-banner {
       margin-top: 14px;
       padding: 12px 14px;
       border-radius: var(--radius-md);
-      background: rgba(245, 169, 127, 0.08);
-      border: 1px solid rgba(245, 169, 127, 0.32);
+      background: rgba(245, 184, 46, 0.08);
+      border: 1px solid rgba(245, 184, 46, 0.38);
     }
 
     .prep-grid {
@@ -1146,12 +1158,38 @@
     }
     .well-btn:hover {
       border-color: var(--ctp-lavender);
-      box-shadow: 0 0 0 2px rgba(183, 189, 248, 0.35);
+      box-shadow: 0 0 0 2px rgba(165, 200, 255, 0.42);
       transform: translateY(-1px);
     }
     .well-btn.assigned {
-      color: #ffffff;
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+      font-weight: 700;
+    }
+    .well-btn.conflict {
+      border: 2px solid var(--ctp-red) !important;
+      outline: 2px dashed #ECF1FC;
+      outline-offset: -3px;
+      background-image: repeating-linear-gradient(-45deg, rgba(17, 21, 33, 0.28) 0 4px, transparent 4px 8px);
+    }
+    .palette-picker-wrap {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      background: var(--ctp-crust);
+      border: 1px solid var(--ctp-surface1);
+      border-radius: var(--radius-md);
+      padding: 4px 8px;
+    }
+    .palette-swatch-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .palette-swatch-chip {
+      width: 10px;
+      height: 12px;
+      border-radius: 2px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
     .well-sub {
       font-size: 9px;
@@ -1266,7 +1304,7 @@
       border-color: var(--ctp-teal);
       background: var(--ctp-mantle);
       color: var(--ctp-text);
-      box-shadow: 0 0 0 1px rgba(139, 213, 202, 0.35);
+      box-shadow: 0 0 0 1px rgba(68, 212, 192, 0.42);
     }
 
     .preview-shell {
@@ -1349,8 +1387,8 @@
        PowerPoint (.pptx) Import Summary
        ======================================================================== */
     .pptx-import-summary {
-      background: rgba(30, 32, 48, 0.92);
-      border: 1px solid rgba(139, 213, 202, 0.42);
+      background: rgba(23, 28, 42, 0.94);
+      border: 1px solid rgba(68, 212, 192, 0.45);
       border-radius: var(--radius-lg);
       padding: 12px 16px;
       display: flex;
@@ -1401,7 +1439,7 @@
         <div>
           <div class="brand-title-row">
             <h1 class="brand-title">Transfection Master Mix &amp; PowerPoint Calculator</h1>
-            <span class="saved-pill" id="savedStatusPill">● Offline Ready</span>
+            <span class="saved-pill" id="savedStatusPill">✔ Offline Ready</span>
           </div>
           <div class="brand-sub">
             Zero-dependency single-file bench tool · Flexible plate formats, minimal-waste serial dilutions &amp; native PowerPoint tables
@@ -1729,11 +1767,26 @@
     <!-- Interactive Plate Map -->
     <section class="panel">
       <div class="panel-header">
-        <div class="panel-title-wrap">
-          <h2 class="panel-title" id="plateMapTitle">Interactive 96-Well Plate Map (A1–H12)</h2>
-          <span class="pill pill-teal" id="platedCountPill">0 wells plated</span>
+        <div>
+          <div class="panel-title-wrap">
+            <h2 class="panel-title" id="plateMapTitle">Interactive 96-Well Plate Map (A1–H12)</h2>
+            <span class="pill pill-teal" id="platedCountPill">0 wells plated</span>
+          </div>
+          <span class="panel-sub" id="plateMapSub">Pick a tube brush below and click wells to assign/unassign · Click a tube color dot to customize colors · Hover any well for delivered ng</span>
         </div>
-        <span class="panel-sub" id="plateMapSub">Pick a tube brush below and click wells to assign/unassign · Click a tube color dot to customize colors · Hover any well for delivered ng</span>
+        <div class="palette-picker-wrap" title="Scientifically verified colorblind-safe condition palettes (WCAG-AA auto-contrast text)">
+          <span class="field-title" style="margin:0;">Palette</span>
+          <span class="palette-swatch-strip" id="platePalettePreview"></span>
+          <select id="platePaletteSelect" class="ctl-select" style="width:auto;padding:3px 7px;font-size:11px;">
+            <option value="viridis">Viridis (Perceptual)</option>
+            <option value="okabe_ito">Okabe–Ito (CUD)</option>
+            <option value="tol_vibrant">Paul Tol (Vibrant/Muted)</option>
+            <option value="plasma">Plasma (Perceptual)</option>
+            <option value="cividis">Cividis (CVD-Optimized)</option>
+            <option value="batlow">Batlow (Crameri)</option>
+          </select>
+          <button type="button" class="btn btn-secondary btn-xs" id="btnApplyPlatePalette" title="Recolor all tubes &amp; plasmids using the selected CVD-safe palette">↺ Recolor</button>
+        </div>
       </div>
 
       <div class="brush-bar" id="plateBrushBar"></div>
@@ -1761,62 +1814,62 @@
         <!-- Left Appearance & Optional CSV Metadata Controls -->
         <div class="style-sidebar">
           <div>
-            <div class="field-title" style="margin-bottom: 6px;">Theme Preset</div>
+            <div class="field-title" style="margin-bottom: 6px;">Theme Preset (CVD-Safe)</div>
             <div class="theme-grid" id="themeButtonsBox">
-              <button type="button" class="theme-btn" data-theme="classic_slate" title="Classic Slate">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Classic Slate</span>
+              <button type="button" class="theme-btn" data-theme="viridis" title="Viridis (Perceptual Uniform)">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Viridis</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #2F3E46; border: 1px solid #64748b;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F8FAFC; border: 1px solid #64748b;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #440154; border: 1px solid #21918C;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F3F8F6; border: 1px solid #21918C;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="midnight_navy" title="Midnight Navy">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Midnight Navy</span>
+              <button type="button" class="theme-btn" data-theme="okabe_ito" title="Okabe–Ito Blue (CUD)">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Okabe–Ito Blue</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #1E3A5F; border: 1px solid #93C5FD;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F0F5FA; border: 1px solid #93C5FD;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #0072B2; border: 1px solid #56B4E9;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F0F7FC; border: 1px solid #56B4E9;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="slate_blue" title="Slate Blue">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Slate Blue</span>
+              <button type="button" class="theme-btn" data-theme="cividis" title="Cividis (CVD-Optimized)">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Cividis</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #3B5B8A; border: 1px solid #BFDBFE;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F4F7FB; border: 1px solid #BFDBFE;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #00204C; border: 1px solid #CBB853;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F4F6F9; border: 1px solid #CBB853;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="royal_lavender" title="Royal Lavender">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Royal Lavender</span>
+              <button type="button" class="theme-btn" data-theme="plasma" title="Plasma (Perceptual)">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Plasma</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #5B4B8A; border: 1px solid #C4B5FD;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F6F4FB; border: 1px solid #C4B5FD;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #46039F; border: 1px solid #CC4778;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F8F3FC; border: 1px solid #CC4778;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="soft_wisteria" title="Soft Wisteria">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Soft Wisteria</span>
+              <button type="button" class="theme-btn" data-theme="tol_teal" title="Paul Tol Teal">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Paul Tol Teal</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #7B68A8; border: 1px solid #DDD6FE;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #FAF7FD; border: 1px solid #DDD6FE;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #006A71; border: 1px solid #44AA99;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F1F9F9; border: 1px solid #44AA99;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="dusty_rose" title="Dusty Rose">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Dusty Rose</span>
+              <button type="button" class="theme-btn" data-theme="batlow" title="Batlow (Crameri Scientific)">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Batlow</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #9E4466; border: 1px solid #FBCFE8;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #FDF5F7; border: 1px solid #FBCFE8;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #011959; border: 1px solid #D29343;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F7F6F1; border: 1px solid #D29343;"></span>
                 </span>
               </button>
-              <button type="button" class="theme-btn" data-theme="sakura_blush" title="Sakura Blush">
-                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sakura Blush</span>
+              <button type="button" class="theme-btn" data-theme="tol_wine" title="Paul Tol Wine">
+                <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Paul Tol Wine</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F4C6D7; border: 1px solid #F9A8D4;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #FFF7FA; border: 1px solid #F9A8D4;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #882255; border: 1px solid #CC6677;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #FBF3F7; border: 1px solid #CC6677;"></span>
                 </span>
               </button>
               <button type="button" class="theme-btn" data-theme="minimal_monochrome" title="Minimal Monochrome">
                 <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Monochrome</span>
                 <span style="display: inline-flex; gap: 2px; flex-shrink: 0;">
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #E5E7EB; border: 1px solid #9CA3AF;"></span>
-                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #FFFFFF; border: 1px solid #9CA3AF;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #1E293B; border: 1px solid #9CA3AF;"></span>
+                  <span style="width: 12px; height: 12px; border-radius: 3px; background: #F3F4F6; border: 1px solid #9CA3AF;"></span>
                 </span>
               </button>
             </div>
@@ -1954,8 +2007,8 @@
         <ul>
           <li><strong>Mock (Filler Only):</strong> 100% empty-vector filler to hit total tube DNA mass.</li>
           <li><strong>Single + Filler:</strong> Specify fixed ng/well or match the molar dose of a plasmid in a 1:1 co-expression control; remainder is topped up with filler.</li>
-          <li><strong>Fixed Total Molar (A:B):</strong> Splits total tube DNA proportionally by molecular length so molar ratio <i>r</i><sub>A</sub> : <i>r</i><sub>B</sub> holds (<code>m<sub>A</sub> = M<sub>total</sub> × (r<sub>A</sub>·L<sub>A</sub>) / (r<sub>A</sub>·L<sub>A</sub> + r<sub>B</sub>·L<sub>B</sub>)</code>).</li>
-          <li><strong>Anchor Titration + Filler:</strong> Holds Plasmid A fixed, calculates Plasmid B by molar ratio, and fills remainder with filler DNA.</li>
+          <li><strong>Fixed Total Molar (A:B[:C]):</strong> Splits total (or capped <code>Mix</code> + filler) DNA proportionally by molecular length across 2 or 3 co-expressed plasmids (<code>A:B</code> or <code>A:B:C</code>, plus optional <code>+ Filler</code> for up to 4 plasmids total).</li>
+          <li><strong>Anchor Titration + Filler:</strong> Holds Plasmid A fixed, calculates Plasmid B (and optional Plasmid C) by molar ratio, and fills remainder with filler DNA (up to 4 plasmids total).</li>
           <li><strong>Direct Mass Entry:</strong> Manual per-well or per-tube ng input with optional automatic filler top-up.</li>
         </ul>
 
@@ -1970,6 +2023,13 @@
         <ul>
           <li>Click <strong>📋 Copy Table</strong> and paste directly into Microsoft PowerPoint (<code>Cmd+V</code> / <code>Ctrl+V</code>) to create an editable native slide table preserving shading, borders, and superscript dilution marks (<code>†</code>, <code>‡</code>, <code>§</code>).</li>
           <li>Drag &amp; drop an existing well-map <code>.pptx</code> anywhere on the page (or click <strong>📥 Import .pptx</strong>) to parse 6–96 well layouts, construct legends, and stoichiometries offline.</li>
+        </ul>
+
+        <h4>4. Colorblind-Safe Accessibility</h4>
+        <ul>
+          <li><strong>6 Scientifically Verified Palettes:</strong> Switch plate map &amp; condition colors between <em>Viridis</em> (default), <em>Okabe–Ito (CUD)</em>, <em>Paul Tol (Vibrant/Muted)</em>, <em>Plasma</em>, <em>Cividis</em>, and <em>Batlow</em> (Crameri) for protanopia, deuteranopia, tritanopia, and grayscale legibility.</li>
+          <li><strong>8 WCAG-AA Table Themes:</strong> Export Studio presets (<em>Viridis</em>, <em>Okabe–Ito Blue</em>, <em>Cividis</em>, <em>Plasma</em>, <em>Paul Tol Teal</em>, <em>Batlow</em>, <em>Paul Tol Wine</em>, and <em>Monochrome</em>) maintain ≥ 4.5:1 text contrast.</li>
+          <li><strong>Automatic Contrast Ink &amp; Redundant Cues:</strong> Well labels, inspector badges, and <code>.pptx</code> cells automatically switch between dark and white text by WCAG relative luminance, while dilution states, sub-minimum volumes, and well conflicts use dashed/solid borders, diagonal striping, and icons (<code>✔</code>, <code>⚠</code>, <code>✖</code>, <code>†</code>) in addition to color.</li>
         </ul>
       </div>
       <div class="modal-footer">
@@ -1986,12 +2046,93 @@
          1. Constants, Plate Formats, Plasmid Registry & Generic Demos
          ====================================================================== */
       var STORAGE_KEY = 'transfection_mastermix_public_v1';
-      var ROW_PALETTE = [
-        '#64748b', '#f59e0b', '#d97706', '#ec4899', '#3b82f6', '#06b6d4',
-        '#14b8a6', '#8b5cf6', '#6366f1', '#10b981', '#84cc16', '#f97316',
-        '#ef4444', '#0ea5e9', '#a855f7', '#eab308', '#22c55e'
-      ];
+      var COLOR_PALETTES = {
+        viridis: {
+          id: 'viridis',
+          name: 'Viridis (Perceptual Uniform)',
+          colors: ['#440154', '#21918C', '#FDE725', '#3B528B', '#5EC962', '#2C728E', '#AADC32', '#472D7B', '#28AE80', '#D8E219', '#31688E', '#7AD151', '#48186A', '#1F9E89'],
+          mockColor: '#5C677D',
+          calibratorLow: '#AADC32',
+          calibratorHigh: '#FDE725',
+          preview: ['#440154', '#3B528B', '#21918C', '#5EC962', '#FDE725']
+        },
+        okabe_ito: {
+          id: 'okabe_ito',
+          name: 'Okabe–Ito (CUD)',
+          colors: ['#0072B2', '#E69F00', '#009E73', '#CC79A7', '#56B4E9', '#D55E00', '#F0E442', '#332288', '#44AA99', '#882255', '#004D7A', '#B87400', '#006B4E', '#9B4D7E'],
+          mockColor: '#5C677D',
+          calibratorLow: '#F0E442',
+          calibratorHigh: '#E69F00',
+          preview: ['#0072B2', '#56B4E9', '#009E73', '#E69F00', '#CC79A7']
+        },
+        tol_vibrant: {
+          id: 'tol_vibrant',
+          name: 'Paul Tol (Vibrant/Muted)',
+          colors: ['#332288', '#88CCEE', '#DDCC77', '#CC6677', '#44AA99', '#AA4499', '#117733', '#EE7733', '#0077BB', '#882255', '#999933', '#33BBEE', '#EE3377', '#009988'],
+          mockColor: '#667085',
+          calibratorLow: '#DDCC77',
+          calibratorHigh: '#EE7733',
+          preview: ['#332288', '#88CCEE', '#44AA99', '#DDCC77', '#CC6677']
+        },
+        plasma: {
+          id: 'plasma',
+          name: 'Plasma (Perceptual)',
+          colors: ['#0D0887', '#C53F73', '#F0F921', '#6A00A8', '#F89540', '#3B049A', '#E16462', '#FCCE25', '#9C179E', '#FCA636', '#5302A3', '#B12A90', '#ED7953', '#7E03A8'],
+          mockColor: '#5C677D',
+          calibratorLow: '#FCCE25',
+          calibratorHigh: '#F89540',
+          preview: ['#0D0887', '#7E03A8', '#C53F73', '#F89540', '#F0F921']
+        },
+        cividis: {
+          id: 'cividis',
+          name: 'Cividis (CVD-Optimized)',
+          colors: ['#00204C', '#CBB853', '#2C4975', '#FFEA46', '#575D6D', '#E5CE2E', '#183564', '#A79B6E', '#3F4E6C', '#DEC63C', '#70706D', '#B9A962', '#0B2A58', '#958F78'],
+          mockColor: '#646B78',
+          calibratorLow: '#E5CE2E',
+          calibratorHigh: '#FFEA46',
+          preview: ['#00204C', '#3F4E6C', '#70706D', '#CBB853', '#FFEA46']
+        },
+        batlow: {
+          id: 'batlow',
+          name: 'Batlow (Crameri Scientific)',
+          colors: ['#011959', '#D29343', '#1C5A62', '#FDB7BC', '#687B3E', '#FACCFA', '#103F60', '#F8A17B', '#3C6D56', '#9D892B', '#092C5E', '#E8995E', '#2A645D', '#88883A'],
+          mockColor: '#5C677D',
+          calibratorLow: '#F8A17B',
+          calibratorHigh: '#D29343',
+          preview: ['#011959', '#1C5A62', '#687B3E', '#D29343', '#FACCFA']
+        }
+      };
+      var ROW_PALETTE = COLOR_PALETTES.viridis.colors;
+
+      function getActivePalette(paletteId) {
+        return COLOR_PALETTES[paletteId] || COLOR_PALETTES.viridis;
+      }
+
+      function getPaletteColor(paletteId, idx) {
+        var pal = getActivePalette(paletteId);
+        return pal.colors[Math.abs(idx || 0) % pal.colors.length];
+      }
+
+      function getContrastTextColor(hex) {
+        var h = String(hex || '').replace('#', '').trim();
+        if (h.length === 3) {
+          h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+        }
+        if (!/^[0-9a-fA-F]{6}$/.test(h)) return '#FFFFFF';
+        var lin = function (c) {
+          var v = c / 255;
+          return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+        };
+        var r = lin(parseInt(h.slice(0, 2), 16));
+        var g = lin(parseInt(h.slice(2, 4), 16));
+        var b = lin(parseInt(h.slice(4, 6), 16));
+        var lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+        var crWhite = 1.05 / (lum + 0.05);
+        var crDark = (lum + 0.05) / (0.0080 + 0.05);
+        return crDark >= crWhite ? '#0F172A' : '#FFFFFF';
+      }
       var QUICK_RATIOS = [[1, 1], [3, 1], [5, 1], [10, 1], [20, 1], [40, 1]];
+      var QUICK_RATIOS_3 = [[1, 1, 1], [5, 5, 1], [10, 10, 1], [10, 1, 1], [20, 20, 1]];
       var ROW_LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
 
       var PLATE_FORMATS = {
@@ -2034,122 +2175,145 @@
       ];
 
       var DEFAULT_PLASMIDS = [
-        { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3b82f6', notes: 'Reporter / donor construct' },
-        { id: 'Plasmid_B', label: 'pCMV-mCherry', shortLabel: 'mCherry', length_bp: 6200, stock_conc_ng_uL: 200, role: 'expression', color: '#e11d48', notes: 'Partner / titrated construct' },
-        { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#64748b', notes: 'Inert backbone DNA mass filler' }
+        { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3B528B', notes: 'Reporter / donor construct' },
+        { id: 'Plasmid_B', label: 'pCMV-mCherry', shortLabel: 'mCherry', length_bp: 6200, stock_conc_ng_uL: 200, role: 'expression', color: '#21918C', notes: 'Partner / titrated construct' },
+        { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#5C677D', notes: 'Inert backbone DNA mass filler' }
       ];
 
       var THEME_PRESETS = {
-        classic_slate: {
-          id: 'classic_slate',
-          name: 'Classic Slate',
-          headerBg: '#2F3E46',
+        viridis: {
+          id: 'viridis',
+          name: 'Viridis',
+          headerBg: '#440154',
           headerText: '#FFFFFF',
+          titleColor: '#440154',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#F8FAFC',
-          borderColor: '#CBD5E1',
+          oddRowBg: '#F3F8F6',
+          borderColor: '#A7CFCB',
           textColor: '#0F172A',
-          mutedTextColor: '#475569',
-          dilutionColor: '#B45309',
-          footnoteBg: '#F1F5F9'
+          mutedTextColor: '#1F6F6B',
+          dilutionColor: '#9E4200',
+          footnoteBg: '#E6F3F0'
         },
-        midnight_navy: {
-          id: 'midnight_navy',
-          name: 'Midnight Navy',
-          headerBg: '#1E3A5F',
+        okabe_ito: {
+          id: 'okabe_ito',
+          name: 'Okabe–Ito Blue',
+          headerBg: '#0072B2',
           headerText: '#FFFFFF',
+          titleColor: '#0072B2',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#F0F5FA',
-          borderColor: '#B8CDE4',
+          oddRowBg: '#F0F7FC',
+          borderColor: '#AED3EB',
           textColor: '#0F172A',
-          mutedTextColor: '#1E40AF',
-          dilutionColor: '#B45309',
-          footnoteBg: '#E4EEF8'
+          mutedTextColor: '#005587',
+          dilutionColor: '#A64300',
+          footnoteBg: '#E3F1FA'
         },
-        slate_blue: {
-          id: 'slate_blue',
-          name: 'Slate Blue',
-          headerBg: '#3B5B8A',
+        cividis: {
+          id: 'cividis',
+          name: 'Cividis',
+          headerBg: '#00204C',
           headerText: '#FFFFFF',
+          titleColor: '#00204C',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#F4F7FB',
-          borderColor: '#C7D6EC',
+          oddRowBg: '#F4F6F9',
+          borderColor: '#B8C4D4',
           textColor: '#0F172A',
-          mutedTextColor: '#334E7B',
-          dilutionColor: '#B45309',
-          footnoteBg: '#EAEFF8'
+          mutedTextColor: '#2A476E',
+          dilutionColor: '#7C5800',
+          footnoteBg: '#E8EDF4'
         },
-        royal_lavender: {
-          id: 'royal_lavender',
-          name: 'Royal Lavender',
-          headerBg: '#5B4B8A',
+        plasma: {
+          id: 'plasma',
+          name: 'Plasma',
+          headerBg: '#46039F',
           headerText: '#FFFFFF',
+          titleColor: '#46039F',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#F6F4FB',
-          borderColor: '#D6CCF0',
-          textColor: '#1E1B4B',
-          mutedTextColor: '#5B4B8A',
-          dilutionColor: '#B45309',
-          footnoteBg: '#EDE9FE'
+          oddRowBg: '#F8F3FC',
+          borderColor: '#D2BAE8',
+          textColor: '#1A0B2E',
+          mutedTextColor: '#6A00A8',
+          dilutionColor: '#A83800',
+          footnoteBg: '#EFE5F9'
         },
-        soft_wisteria: {
-          id: 'soft_wisteria',
-          name: 'Soft Wisteria',
-          headerBg: '#7B68A8',
+        tol_teal: {
+          id: 'tol_teal',
+          name: 'Paul Tol Teal',
+          headerBg: '#006A71',
           headerText: '#FFFFFF',
+          titleColor: '#006A71',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#FAF7FD',
-          borderColor: '#E2D8F3',
-          textColor: '#2E1065',
-          mutedTextColor: '#6D28D9',
-          dilutionColor: '#B45309',
-          footnoteBg: '#F3E8FF'
+          oddRowBg: '#F1F9F9',
+          borderColor: '#A9D6D9',
+          textColor: '#0F172A',
+          mutedTextColor: '#005C63',
+          dilutionColor: '#9E3B00',
+          footnoteBg: '#E2F2F3'
         },
-        dusty_rose: {
-          id: 'dusty_rose',
-          name: 'Dusty Rose',
-          headerBg: '#9E4466',
+        batlow: {
+          id: 'batlow',
+          name: 'Batlow',
+          headerBg: '#011959',
           headerText: '#FFFFFF',
+          titleColor: '#011959',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#FDF5F7',
-          borderColor: '#F3C6D6',
-          textColor: '#3B0D1E',
-          mutedTextColor: '#9D174D',
-          dilutionColor: '#B45309',
-          footnoteBg: '#FCE7F3'
+          oddRowBg: '#F7F6F1',
+          borderColor: '#C9C8B8',
+          textColor: '#0F172A',
+          mutedTextColor: '#1C5A62',
+          dilutionColor: '#8C4A00',
+          footnoteBg: '#ECECE2'
         },
-        sakura_blush: {
-          id: 'sakura_blush',
-          name: 'Sakura Blush',
-          headerBg: '#F4C6D7',
-          headerText: '#5C1F38',
-          titleColor: '#9E4466',
+        tol_wine: {
+          id: 'tol_wine',
+          name: 'Paul Tol Wine',
+          headerBg: '#882255',
+          headerText: '#FFFFFF',
+          titleColor: '#882255',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#FFF7FA',
-          borderColor: '#F5B8CE',
-          textColor: '#3B0D1E',
-          mutedTextColor: '#9D174D',
-          dilutionColor: '#9A3412',
-          footnoteBg: '#FCE7F3'
+          oddRowBg: '#FBF3F7',
+          borderColor: '#E0B8CC',
+          textColor: '#2B0A1B',
+          mutedTextColor: '#6B1B43',
+          dilutionColor: '#005A9C',
+          footnoteBg: '#F4E4EC'
         },
         minimal_monochrome: {
           id: 'minimal_monochrome',
           name: 'Minimal Monochrome',
-          headerBg: '#E5E7EB',
-          headerText: '#111827',
+          headerBg: '#1E293B',
+          headerText: '#FFFFFF',
           titleColor: '#111827',
           evenRowBg: '#FFFFFF',
-          oddRowBg: '#F9FAFB',
+          oddRowBg: '#F3F4F6',
           borderColor: '#9CA3AF',
           textColor: '#111827',
-          mutedTextColor: '#4B5563',
+          mutedTextColor: '#374151',
           dilutionColor: '#111827',
-          footnoteBg: '#F3F4F6'
+          footnoteBg: '#E5E7EB'
         }
       };
 
+      var LEGACY_THEME_MAP = {
+        classic_slate: 'viridis',
+        midnight_navy: 'cividis',
+        slate_blue: 'okabe_ito',
+        royal_lavender: 'plasma',
+        soft_wisteria: 'plasma',
+        dusty_rose: 'tol_wine',
+        sakura_blush: 'tol_wine',
+        minimal_monochrome: 'minimal_monochrome'
+      };
+
+      function resolveTableTheme(themeId) {
+        if (THEME_PRESETS[themeId]) return THEME_PRESETS[themeId];
+        var mapped = LEGACY_THEME_MAP[themeId];
+        return (mapped && THEME_PRESETS[mapped]) ? THEME_PRESETS[mapped] : THEME_PRESETS.viridis;
+      }
+
       var WELLMAP_HEADERS = [
-        'well', 'plasmid_1', 'mass_ng_1', 'plasmid_2', 'mass_ng_2', 'filler_ng',
+        'well', 'plasmid_1', 'mass_ng_1', 'plasmid_2', 'mass_ng_2', 'plasmid_3', 'mass_ng_3', 'filler_ng',
         'cell_line', 'passage', 'transfection_reagent', 'hours_post_transfection',
         'label', 'assay_date', 'mix_total_uL', 'mix_added_uL', 'reagent_uL_in_well',
         'stain', 'stain_stock_uM', 'stain_final_uM', 'stain_min',
@@ -2162,7 +2326,7 @@
 
       function defaultTableStyle() {
         return {
-          theme: 'classic_slate',
+          theme: 'viridis',
           cellFormat: 'stacked',
           emptySymbol: '—',
           fontFamily: 'Arial',
@@ -2220,7 +2384,8 @@
           optiMemCompensation: true,
           lowExpressionPlasmidId: '',
           lowExpressionThresholdNg: 25,
-          fillerPlasmidId: 'Empty_Vec'
+          fillerPlasmidId: 'Empty_Vec',
+          colorPalette: 'viridis'
         }, overrides || {});
       }
 
@@ -2234,6 +2399,10 @@
           plasmidB: '',
           ratioA: 1,
           ratioB: 1,
+          plasmidC: '',
+          ratioC: 1,
+          fixedUseFiller: false,
+          fixedExprMassPerWellNg: null,
           singleMassPerWellNg: 50,
           matchRefMode: false,
           matchRefPartnerId: '',
@@ -2245,7 +2414,7 @@
           directAutoFillFiller: true,
           cellDilutionOverrides: {},
           platedWells: '',
-          color: '#3b82f6'
+          color: '#3B528B'
         }, partial || {});
       }
 
@@ -2269,9 +2438,9 @@
 
         if (templateId === 'demo_titration') {
           var tPlasmids = [
-            { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3b82f6', notes: 'Anchor construct' },
-            { id: 'Plasmid_B', label: 'pCMV-mCherry', shortLabel: 'mCherry', length_bp: 6200, stock_conc_ng_uL: 200, role: 'expression', color: '#e11d48', notes: 'Titrated partner construct' },
-            { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#64748b', notes: 'Backbone DNA filler' }
+            { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3B528B', notes: 'Anchor construct' },
+            { id: 'Plasmid_B', label: 'pCMV-mCherry', shortLabel: 'mCherry', length_bp: 6200, stock_conc_ng_uL: 200, role: 'expression', color: '#21918C', notes: 'Titrated partner construct' },
+            { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#5C677D', notes: 'Backbone DNA filler' }
           ];
           return {
             version: 1,
@@ -2292,18 +2461,19 @@
               dmemPerWellUl: 500,
               lowExpressionPlasmidId: 'Plasmid_B',
               lowExpressionThresholdNg: 25,
-              fillerPlasmidId: 'Empty_Vec'
+              fillerPlasmidId: 'Empty_Vec',
+              colorPalette: 'viridis'
             }),
             plasmids: tPlasmids,
             activePlasmidIds: ['Plasmid_A', 'Plasmid_B', 'Empty_Vec'],
             rows: [
-              makeRow({ uid: 'dt_t1', tube: 'T1', condition: 'Mock (Empty_Vec)', mode: 'mock', platedWells: 'A1, B1', color: '#64748b' }),
-              makeRow({ uid: 'dt_t2', tube: 'T2', condition: 'Plasmid_A only', mode: 'single_filler', plasmidA: 'Plasmid_A', singleMassPerWellNg: 150, platedWells: 'A2, B2', color: '#3b82f6' }),
-              makeRow({ uid: 'dt_t3', tube: 'T3', condition: 'A : B (1 : 1)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 1, ratioB: 1, platedWells: 'A3, B3', color: '#0d9488' }),
-              makeRow({ uid: 'dt_t4', tube: 'T4', condition: 'A : B (3 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 3, ratioB: 1, platedWells: 'A4, B4', color: '#8b5cf6' }),
-              makeRow({ uid: 'dt_t5', tube: 'T5', condition: 'A : B (10 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 10, ratioB: 1, platedWells: 'A5, B5', color: '#ec4899' }),
-              makeRow({ uid: 'dt_t6', tube: 'T6', condition: 'A : B (40 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 40, ratioB: 1, platedWells: 'A6, B6', color: '#f97316' }),
-              makeRow({ uid: 'dt_t7', tube: 'T7', condition: 'Plasmid_B trace (1:1000)', mode: 'single_filler', plasmidA: 'Plasmid_B', singleMassPerWellNg: 0.2, platedWells: 'C1, D1', color: '#e11d48' })
+              makeRow({ uid: 'dt_t1', tube: 'T1', condition: 'Mock (Empty_Vec)', mode: 'mock', platedWells: 'A1, B1', color: '#5C677D' }),
+              makeRow({ uid: 'dt_t2', tube: 'T2', condition: 'Plasmid_A only', mode: 'single_filler', plasmidA: 'Plasmid_A', singleMassPerWellNg: 150, platedWells: 'A2, B2', color: '#440154' }),
+              makeRow({ uid: 'dt_t3', tube: 'T3', condition: 'A : B (1 : 1)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 1, ratioB: 1, platedWells: 'A3, B3', color: '#3B528B' }),
+              makeRow({ uid: 'dt_t4', tube: 'T4', condition: 'A : B (3 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 3, ratioB: 1, platedWells: 'A4, B4', color: '#21918C' }),
+              makeRow({ uid: 'dt_t5', tube: 'T5', condition: 'A : B (10 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 10, ratioB: 1, platedWells: 'A5, B5', color: '#5EC962' }),
+              makeRow({ uid: 'dt_t6', tube: 'T6', condition: 'A : B (40 : 1)', mode: 'anchor_titration', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', anchorMassPerWellNg: 140, ratioA: 40, ratioB: 1, platedWells: 'A6, B6', color: '#FDE725' }),
+              makeRow({ uid: 'dt_t7', tube: 'T7', condition: 'Plasmid_B trace (1:1000)', mode: 'single_filler', plasmidA: 'Plasmid_B', singleMassPerWellNg: 0.2, platedWells: 'C1, D1', color: '#2C728E' })
             ],
             tableStyle: defaultTableStyle(),
             wellmapMetadata: defaultWellmapMeta()
@@ -2312,10 +2482,10 @@
 
         // 'demo_coexpr' (default generic 96-well co-expression demo)
         var cPlasmids = [
-          { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3b82f6', notes: 'Donor expression construct' },
-          { id: 'Plasmid_B', label: 'pCMV-HaloTag-Partner', shortLabel: 'Partner', length_bp: 8400, stock_conc_ng_uL: 200, role: 'expression', color: '#e11d48', notes: 'Co-expressed partner construct' },
-          { id: 'Calibrator', label: 'pCMV-EGFP-P2A-HaloTag', shortLabel: 'Calibrator', length_bp: 7200, stock_conc_ng_uL: 200, role: 'calibrator', color: '#d97706', notes: '1:1 stoichiometry reference control' },
-          { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#64748b', notes: 'Backbone DNA mass filler' }
+          { id: 'Plasmid_A', label: 'pCMV-EGFP', shortLabel: 'EGFP', length_bp: 5500, stock_conc_ng_uL: 200, role: 'expression', color: '#3B528B', notes: 'Donor expression construct' },
+          { id: 'Plasmid_B', label: 'pCMV-HaloTag-Partner', shortLabel: 'Partner', length_bp: 8400, stock_conc_ng_uL: 200, role: 'expression', color: '#21918C', notes: 'Co-expressed partner construct' },
+          { id: 'Calibrator', label: 'pCMV-EGFP-P2A-HaloTag', shortLabel: 'Calibrator', length_bp: 7200, stock_conc_ng_uL: 200, role: 'calibrator', color: '#FDE725', notes: '1:1 stoichiometry reference control' },
+          { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#5C677D', notes: 'Backbone DNA mass filler' }
         ];
         return {
           version: 1,
@@ -2336,18 +2506,19 @@
             dmemPerWellUl: 200,
             lowExpressionPlasmidId: 'Plasmid_B',
             lowExpressionThresholdNg: 25,
-            fillerPlasmidId: 'Empty_Vec'
+            fillerPlasmidId: 'Empty_Vec',
+            colorPalette: 'viridis'
           }),
           plasmids: cPlasmids,
           activePlasmidIds: ['Plasmid_A', 'Plasmid_B', 'Calibrator', 'Empty_Vec'],
           rows: [
-            makeRow({ uid: 'dc_t1', tube: 'T1', condition: 'Mock (Empty_Vec)', mode: 'mock', platedWells: 'B2, C2', color: '#64748b' }),
-            makeRow({ uid: 'dc_t2', tube: 'T2', condition: 'Calibrator LOW (50 ng)', mode: 'single_filler', plasmidA: 'Calibrator', singleMassPerWellNg: 50, platedWells: 'B3', color: '#f59e0b' }),
-            makeRow({ uid: 'dc_t3', tube: 'T3', condition: 'Calibrator HIGH (200 ng)', mode: 'single_filler', plasmidA: 'Calibrator', singleMassPerWellNg: 200, platedWells: 'C3', color: '#d97706' }),
-            makeRow({ uid: 'dc_t4', tube: 'T4', condition: 'Plasmid_A only (1:1 dose)', mode: 'single_filler', plasmidA: 'Plasmid_A', matchRefMode: true, matchRefPartnerId: 'Plasmid_B', matchRefRatioA: 1, matchRefRatioB: 1, platedWells: 'B4, C4', color: '#3b82f6' }),
-            makeRow({ uid: 'dc_t5', tube: 'T5', condition: 'Plasmid_B only (1:1 dose)', mode: 'single_filler', plasmidA: 'Plasmid_B', matchRefMode: true, matchRefPartnerId: 'Plasmid_A', matchRefRatioA: 1, matchRefRatioB: 1, platedWells: 'B5, C5', color: '#e11d48' }),
-            makeRow({ uid: 'dc_t6', tube: 'T6', condition: 'A + B (1 : 1 molar)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 1, ratioB: 1, platedWells: 'B6, C6', color: '#7c3aed' }),
-            makeRow({ uid: 'dc_t7', tube: 'T7', condition: 'A + B (10 : 1 molar)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 10, ratioB: 1, platedWells: 'B7, C7', color: '#059669' })
+            makeRow({ uid: 'dc_t1', tube: 'T1', condition: 'Mock (Empty_Vec)', mode: 'mock', platedWells: 'B2, C2', color: '#5C677D' }),
+            makeRow({ uid: 'dc_t2', tube: 'T2', condition: 'Calibrator LOW (50 ng)', mode: 'single_filler', plasmidA: 'Calibrator', singleMassPerWellNg: 50, platedWells: 'B3', color: '#AADC32' }),
+            makeRow({ uid: 'dc_t3', tube: 'T3', condition: 'Calibrator HIGH (200 ng)', mode: 'single_filler', plasmidA: 'Calibrator', singleMassPerWellNg: 200, platedWells: 'C3', color: '#FDE725' }),
+            makeRow({ uid: 'dc_t4', tube: 'T4', condition: 'Plasmid_A only (1:1 dose)', mode: 'single_filler', plasmidA: 'Plasmid_A', matchRefMode: true, matchRefPartnerId: 'Plasmid_B', matchRefRatioA: 1, matchRefRatioB: 1, platedWells: 'B4, C4', color: '#440154' }),
+            makeRow({ uid: 'dc_t5', tube: 'T5', condition: 'Plasmid_B only (1:1 dose)', mode: 'single_filler', plasmidA: 'Plasmid_B', matchRefMode: true, matchRefPartnerId: 'Plasmid_A', matchRefRatioA: 1, matchRefRatioB: 1, platedWells: 'B5, C5', color: '#3B528B' }),
+            makeRow({ uid: 'dc_t6', tube: 'T6', condition: 'A + B (1 : 1 molar)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 1, ratioB: 1, platedWells: 'B6, C6', color: '#21918C' }),
+            makeRow({ uid: 'dc_t7', tube: 'T7', condition: 'A + B (10 : 1 molar)', mode: 'fixed_total_molar', plasmidA: 'Plasmid_A', plasmidB: 'Plasmid_B', ratioA: 10, ratioB: 1, platedWells: 'B7, C7', color: '#5EC962' })
           ],
           tableStyle: defaultTableStyle(),
           wellmapMetadata: defaultWellmapMeta()
@@ -2449,25 +2620,46 @@
         if (row.mode === 'fixed_total_molar') {
           var fpA = row.plasmidA ? plasmidMap.get(row.plasmidA) : null;
           var fpB = row.plasmidB ? plasmidMap.get(row.plasmidB) : null;
+          var fpC = row.plasmidC ? plasmidMap.get(row.plasmidC) : null;
           if (row.plasmidA && !fpA) missingIds.add(row.plasmidA);
           if (row.plasmidB && !fpB) missingIds.add(row.plasmidB);
+          if (row.plasmidC && !fpC) missingIds.add(row.plasmidC);
 
-          if (fpA && fpB) {
-            var frA = Math.max(0, row.ratioA);
-            var frB = Math.max(0, row.ratioB);
-            var wA = frA * fpA.length_bp;
-            var wB = frB * fpB.length_bp;
-            var fDenom = wA + wB;
-            if (fDenom > 0) {
-              var fmA = targetTubeNg * (wA / fDenom);
-              var fmB = targetTubeNg - fmA;
-              if (fmA > 0.05) addMass(masses, fpA.id, fmA);
-              if (fmB > 0.05) addMass(masses, fpB.id, fmB);
+          var exprBudgetNg = row.fixedUseFiller
+            ? Math.max(0, (Number(row.fixedExprMassPerWellNg) || 0) * gp.scaleMultiplier)
+            : targetTubeNg;
+
+          var activeSlots = [];
+          if (fpA) activeSlots.push({ p: fpA, r: Math.max(0, Number(row.ratioA) || 0) });
+          if (fpB) activeSlots.push({ p: fpB, r: Math.max(0, Number(row.ratioB) || 0) });
+          if (fpC) activeSlots.push({ p: fpC, r: Math.max(0, Number(row.ratioC) || 0) });
+
+          var exprAssignedNg = 0;
+          if (activeSlots.length >= 2) {
+            var weights = activeSlots.map(function (s) { return s.r * s.p.length_bp; });
+            var fDenom = weights.reduce(function (sum, w) { return sum + w; }, 0);
+            if (fDenom > 0 && exprBudgetNg > 0) {
+              for (var si = 0; si < activeSlots.length; si++) {
+                var fm = exprBudgetNg * (weights[si] / fDenom);
+                if (fm > 0.05) {
+                  addMass(masses, activeSlots[si].p.id, fm);
+                  exprAssignedNg += fm;
+                }
+              }
             }
-          } else if (fpA) {
-            addMass(masses, fpA.id, targetTubeNg);
-          } else if (fpB) {
-            addMass(masses, fpB.id, targetTubeNg);
+          } else if (activeSlots.length === 1) {
+            if (exprBudgetNg > 0.05) {
+              addMass(masses, activeSlots[0].p.id, exprBudgetNg);
+              exprAssignedNg = exprBudgetNg;
+            }
+          }
+
+          if (row.fixedUseFiller) {
+            var fRem = targetTubeNg - exprAssignedNg;
+            if (fRem > 0.05) {
+              if (!plasmidMap.has(fillerId)) missingIds.add(fillerId);
+              else addMass(masses, fillerId, fRem);
+            }
           }
           return masses;
         }
@@ -2475,20 +2667,29 @@
         if (row.mode === 'anchor_titration') {
           var apA = row.plasmidA ? plasmidMap.get(row.plasmidA) : null;
           var apB = row.plasmidB ? plasmidMap.get(row.plasmidB) : null;
+          var apC = row.plasmidC ? plasmidMap.get(row.plasmidC) : null;
           if (row.plasmidA && !apA) missingIds.add(row.plasmidA);
           if (row.plasmidB && !apB) missingIds.add(row.plasmidB);
+          if (row.plasmidC && !apC) missingIds.add(row.plasmidC);
 
           var amA = 0;
           var amB = 0;
+          var amC = 0;
           if (apA) {
             amA = Math.max(0, row.anchorMassPerWellNg * gp.scaleMultiplier);
             if (amA > 0.05) addMass(masses, apA.id, amA);
-            if (apB && row.ratioA > 0 && apA.length_bp > 0) {
-              amB = amA * ((row.ratioB * apB.length_bp) / (row.ratioA * apA.length_bp));
-              if (amB > 0.05) addMass(masses, apB.id, amB);
+            if (row.ratioA > 0 && apA.length_bp > 0) {
+              if (apB) {
+                amB = amA * ((Math.max(0, Number(row.ratioB) || 0) * apB.length_bp) / (row.ratioA * apA.length_bp));
+                if (amB > 0.05) addMass(masses, apB.id, amB);
+              }
+              if (apC) {
+                amC = amA * ((Math.max(0, Number(row.ratioC) || 0) * apC.length_bp) / (row.ratioA * apA.length_bp));
+                if (amC > 0.05) addMass(masses, apC.id, amC);
+              }
             }
           }
-          var aRem = targetTubeNg - amA - amB;
+          var aRem = targetTubeNg - (amA > 0.05 ? amA : 0) - (amB > 0.05 ? amB : 0) - (amC > 0.05 ? amC : 0);
           if (aRem > 0.05) {
             if (!plasmidMap.has(fillerId)) missingIds.add(fillerId);
             else addMass(masses, fillerId, aRem);
@@ -2524,6 +2725,15 @@
       }
 
       var DILUTION_SYMBOLS = ['†', '‡', '§', '¶', '‖', '*'];
+      var EXPORT_BUFFER_ALERT_COLOR = '#0066B8';
+      var EXPORT_DILUTION_TIER_COLORS = [
+        '#B04400',
+        '#A61C81',
+        '#007355',
+        '#8A5E00',
+        '#5B21B6',
+        '#B91C4A'
+      ];
       var STANDARD_DILUTION_TIERS = [10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000];
       var PRIMARY_BENCH_FACTORS = [2, 4, 5, 10, 20, 50, 100];
 
@@ -2687,11 +2897,14 @@
         }
 
         var byFactor = new Map();
+        var colorByFactor = new Map();
         var entries = [];
         factors.forEach(function (f, i) {
           var sym = i < DILUTION_SYMBOLS.length ? DILUTION_SYMBOLS[i] : ('*' + (i + 1));
+          var tierColor = EXPORT_DILUTION_TIER_COLORS[i % EXPORT_DILUTION_TIER_COLORS.length];
           byFactor.set(f, sym);
-          entries.push({ factor: f, symbol: sym });
+          colorByFactor.set(f, tierColor);
+          entries.push({ factor: f, symbol: sym, color: tierColor });
         });
 
         var bufLabel = (gp && gp.bufferName) ? gp.bufferName : 'Buffer';
@@ -2703,7 +2916,7 @@
           footnoteText = entries.map(function (e) { return e.symbol + ' = 1:' + e.factor; }).join(', ') +
             ' working dilutions' + (gp && gp.optiMemCompensation ? (' (' + bufLabel + ' volume compensated)') : '');
         }
-        return { byFactor: byFactor, entries: entries, footnoteText: footnoteText };
+        return { byFactor: byFactor, colorByFactor: colorByFactor, entries: entries, footnoteText: footnoteText };
       }
 
       function solveAutoDilutionFactors(plasmidEntries, gp, rowForcedExtraUl) {
@@ -3282,6 +3495,7 @@
               workingConcNgUl: plasmid.stock_conc_ng_uL / F,
               dilutionFactor: F,
               symbol: symMap.byFactor.get(F) || '†',
+              color: symMap.colorByFactor.get(F) || EXPORT_DILUTION_TIER_COLORS[0],
               totalDilutedVolNeededUl: rec.directNeededUl,
               downstreamVolNeededUl: dsNeeded,
               downstreamTargets: downstreamTargets[F] || [],
@@ -3327,7 +3541,7 @@
 
         var columns = [];
         if (style.showColumns.tube) columns.push({ key: 'tube', title: 'Tube', align: 'center', kind: 'meta' });
-        if (style.showColumns.condition) columns.push({ key: 'condition', title: 'Condition', align: 'left', kind: 'meta' });
+        if (style.showColumns.condition) columns.push({ key: 'condition', title: 'Condition', align: 'center', kind: 'meta' });
         if (style.showColumns.optiMem) columns.push({ key: 'optiMem', title: gp.bufferName || 'Opti-MEM', align: 'center', kind: 'volume' });
 
         activePlasmidIds.forEach(function (pid) {
@@ -3358,11 +3572,22 @@
 
         var dilMeta = getDilutionSymbolMap(computedRows, gp);
         var hasAnyDilution = dilMeta.entries.length > 0;
+        var baseBufUl = Number.isFinite(gp.baseOptiMemUl) ? gp.baseOptiMemUl : 50;
+        var hasModifiedBuffer = false;
         var tableRows = computedRows.map(function (cr) {
           return columns.map(function (col) {
             if (col.key === 'tube') return { kind: 'text', text: cr.row.tube };
             if (col.key === 'condition') return { kind: 'text', text: cr.row.condition };
-            if (col.key === 'optiMem') return { kind: 'volume', text: cr.optiMemUl.toFixed(2) + ' µL' };
+            if (col.key === 'optiMem') {
+              var isBufModified = Math.abs(cr.optiMemUl - baseBufUl) > 0.005;
+              if (isBufModified) hasModifiedBuffer = true;
+              return {
+                kind: 'opti_mem',
+                text: cr.optiMemUl.toFixed(2) + ' µL',
+                isModified: isBufModified,
+                alertColor: isBufModified ? EXPORT_BUFFER_ALERT_COLOR : null
+              };
+            }
             if (col.key === 'reagent') return { kind: 'volume', text: cr.reagentUl.toFixed(2) + ' µL' };
             if (col.key === 'totalTubeVol') return { kind: 'volume', text: cr.totalTubeVolUl.toFixed(2) + ' µL' };
             if (col.key === 'platedWells') {
@@ -3393,7 +3618,8 @@
               massStr: massStr,
               isDiluted: cell.isDiluted,
               dilutionFactor: cell.dilutionFactor,
-              dilutionSymbol: sym
+              dilutionSymbol: sym,
+              dilutionColor: cell.isDiluted ? (dilMeta.colorByFactor.get(cell.dilutionFactor) || EXPORT_DILUTION_TIER_COLORS[0]) : null
             };
           });
         });
@@ -3402,6 +3628,10 @@
           columns: columns,
           rows: tableRows,
           hasAnyDilution: hasAnyDilution,
+          hasModifiedBuffer: hasModifiedBuffer,
+          bufferName: gp.bufferName || 'Opti-MEM',
+          baseBufferUl: baseBufUl,
+          bufferAlertColor: EXPORT_BUFFER_ALERT_COLOR,
           footnoteText: dilMeta.footnoteText,
           dilutionLegend: dilMeta.entries
         };
@@ -3414,7 +3644,7 @@
       }
 
       function buildPowerPointHtmlTable(model, style) {
-        var theme = THEME_PRESETS[style.theme] || THEME_PRESETS.classic_slate;
+        var theme = resolveTableTheme(style.theme);
         var fontCss = resolveFontCss(style.fontFamily);
         var padCss = style.padding === 'compact' ? '4px 6px' : '6px 9px';
         var fontPt = style.fontSizePt;
@@ -3445,10 +3675,10 @@
           var rowBg = rIdx % 2 === 0 ? theme.evenRowBg : theme.oddRowBg;
           var tds = rowCells.map(function (cell, cIdx) {
             var col = model.columns[cIdx];
-            var isBold = col.key === 'tube';
+            var isCellBold = col.key === 'tube' || col.key === 'condition' || (cell.kind === 'opti_mem' && cell.isModified);
             var textColor = cell.kind === 'empty'
               ? theme.mutedTextColor
-              : (cell.isDiluted ? theme.dilutionColor : theme.textColor);
+              : ((cell.kind === 'opti_mem' && cell.isModified) ? cell.alertColor : theme.textColor);
 
             var tdStyle = [
               'background-color: ' + rowBg,
@@ -3456,7 +3686,7 @@
               'border: 1px solid ' + theme.borderColor,
               'font-family: ' + fontCss,
               'font-size: ' + fontPt + 'pt',
-              'font-weight: ' + (isBold ? 'bold' : 'normal'),
+              'font-weight: ' + (isCellBold ? 'bold' : 'normal'),
               'text-align: ' + col.align,
               'vertical-align: middle',
               'padding: ' + padCss
@@ -3464,15 +3694,18 @@
 
             var innerHtml = '';
             if (cell.kind === 'plasmid_vol') {
+              var volColor = cell.isDiluted ? (cell.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
               var supHtml = cell.isDiluted
-                ? '<sup style="font-weight: bold; color: ' + theme.dilutionColor + ';">' + escapeHtml(cell.dilutionSymbol || '†') + '</sup>'
+                ? '<sup style="font-weight: bold; color: ' + volColor + ';">' + escapeHtml(cell.dilutionSymbol || '†') + '</sup>'
                 : '';
+              var volHtml = '<strong style="font-weight: bold; color: ' + volColor + ';">' + escapeHtml(cell.volStr || '') + supHtml + '</strong>';
+              var massHtml = '<span style="font-size: ' + subFontPt + 'pt; font-weight: normal; color: ' + theme.mutedTextColor + ';">' + escapeHtml(cell.massStr || '') + '</span>';
               if (style.cellFormat === 'volume_only') {
-                innerHtml = escapeHtml(cell.volStr || '') + supHtml;
+                innerHtml = volHtml;
               } else if (style.cellFormat === 'inline') {
-                innerHtml = escapeHtml(cell.volStr || '') + supHtml + ' <span style="font-size: ' + subFontPt + 'pt; color: ' + theme.mutedTextColor + ';">' + escapeHtml(cell.massStr || '') + '</span>';
+                innerHtml = volHtml + ' ' + massHtml;
               } else {
-                innerHtml = escapeHtml(cell.volStr || '') + supHtml + '<br><span style="font-size: ' + subFontPt + 'pt; color: ' + theme.mutedTextColor + ';">' + escapeHtml(cell.massStr || '') + '</span>';
+                innerHtml = volHtml + '<br>' + massHtml;
               }
             } else {
               innerHtml = escapeHtml(cell.text);
@@ -3483,8 +3716,18 @@
           return '<tr>' + tds + '</tr>';
         }).join('');
 
-        var footnoteRow = (model.hasAnyDilution && model.footnoteText && model.columns.length > 0)
-          ? '<tr><td colspan="' + model.columns.length + '" style="background-color: ' + theme.footnoteBg + '; color: ' + theme.mutedTextColor + '; border: 1px solid ' + theme.borderColor + '; font-family: ' + fontCss + '; font-size: ' + subFontPt + 'pt; font-weight: normal; text-align: left; vertical-align: middle; padding: ' + padCss + ';">' + escapeHtml(model.footnoteText) + '</td></tr>'
+        var footnotePartsHtml = [];
+        if (model.hasAnyDilution && model.dilutionLegend && model.dilutionLegend.length > 0) {
+          var legHtml = model.dilutionLegend.map(function (e) {
+            return '<strong style="font-weight: bold; color: ' + e.color + ';">' + escapeHtml(e.symbol + ' = 1:' + e.factor) + '</strong>';
+          }).join(', ');
+          footnotePartsHtml.push(legHtml + ' working dilution' + (model.dilutionLegend.length === 1 ? '' : 's'));
+        }
+        if (model.hasModifiedBuffer) {
+          footnotePartsHtml.push('<strong style="font-weight: bold; color: ' + model.bufferAlertColor + ';">' + escapeHtml(model.bufferName) + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL</strong> (buffer compensated)');
+        }
+        var footnoteRow = (footnotePartsHtml.length > 0 && model.columns.length > 0)
+          ? '<tr><td colspan="' + model.columns.length + '" style="background-color: ' + theme.footnoteBg + '; color: ' + theme.mutedTextColor + '; border: 1px solid ' + theme.borderColor + '; font-family: ' + fontCss + '; font-size: ' + subFontPt + 'pt; font-weight: normal; text-align: center; vertical-align: middle; padding: ' + padCss + ';">' + footnotePartsHtml.join(' · ') + '</td></tr>'
           : '';
 
         var tableStyle = [
@@ -3698,13 +3941,16 @@
         var color = stripHex(opts.color || '000000');
         var fontFace = escapeXml(opts.fontFace || 'Arial');
         var algn = ooxmlAlignCode(opts.align || 'left');
+        var runsXml = Array.isArray(text)
+          ? text.map(function (r) { return ooxmlRun(r.text, Object.assign({}, opts, r)); }).join('')
+          : ooxmlRun(text, opts);
         return '<p:sp>' +
           '<p:nvSpPr><p:cNvPr id="' + shapeId + '" name="' + escapeXml(name) + '"/><p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr>' +
           '<p:spPr><a:xfrm><a:off x="' + inToEmu(xIn) + '" y="' + inToEmu(yIn) + '"/><a:ext cx="' + inToEmu(wIn) + '" cy="' + inToEmu(hIn) + '"/></a:xfrm>' +
           '<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln/></p:spPr>' +
           '<p:txBody><a:bodyPr wrap="square" rtlCol="0" anchor="ctr"/><a:lstStyle/>' +
           '<a:p><a:pPr algn="' + algn + '" indent="0" marL="0"><a:buNone/></a:pPr>' +
-          ooxmlRun(text, opts) +
+          runsXml +
           '<a:endParaRPr lang="en-US" sz="' + sz + '" dirty="0"><a:solidFill><a:srgbClr val="' + color + '"/></a:solidFill><a:latin typeface="' + fontFace + '"/></a:endParaRPr>' +
           '</a:p></p:txBody></p:sp>';
       }
@@ -3762,7 +4008,7 @@
       }
 
       function generatePptxBytes(computedRows, plasmids, activePlasmidIds, gp, style, prepItems) {
-        var theme = THEME_PRESETS[style.theme] || THEME_PRESETS.classic_slate;
+        var theme = resolveTableTheme(style.theme);
         var fontFace = style.fontFamily || 'Arial';
         var fontPt = style.fontSizePt || 10;
         var subFontPt = Math.max(7, fontPt - 1.5);
@@ -3825,25 +4071,27 @@
           var rowBg = rIdx % 2 === 0 ? theme.evenRowBg : theme.oddRowBg;
           var tcsXml = rowCells.map(function (cell, cIdx) {
             var col = model.columns[cIdx];
-            var baseCol = cell.kind === 'empty'
-              ? theme.mutedTextColor
-              : (cell.isDiluted ? theme.dilutionColor : theme.textColor);
             var paras;
             if (cell.kind === 'plasmid_vol') {
-              var line1 = [{ text: cell.volStr || '', fontFace: fontFace, fontSize: fontPt, bold: !!cell.isDiluted, color: baseCol }];
+              var volColor = cell.isDiluted ? (cell.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
+              var line1 = [{ text: cell.volStr || '', fontFace: fontFace, fontSize: fontPt, bold: true, color: volColor }];
               if (cell.isDiluted) {
-                line1.push({ text: cell.dilutionSymbol || '†', fontFace: fontFace, fontSize: fontPt, bold: true, superscript: true, color: theme.dilutionColor });
+                line1.push({ text: cell.dilutionSymbol || '†', fontFace: fontFace, fontSize: fontPt, bold: true, superscript: true, color: volColor });
               }
               if (style.cellFormat === 'volume_only' || !cell.massStr) {
                 paras = [line1];
               } else if (style.cellFormat === 'inline') {
-                line1.push({ text: ' ' + cell.massStr, fontFace: fontFace, fontSize: subFontPt, color: theme.mutedTextColor });
+                line1.push({ text: ' ' + cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: theme.mutedTextColor });
                 paras = [line1];
               } else {
-                paras = [line1, [{ text: cell.massStr, fontFace: fontFace, fontSize: subFontPt, color: theme.mutedTextColor }]];
+                paras = [line1, [{ text: cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: theme.mutedTextColor }]];
               }
             } else {
-              paras = [[{ text: cell.text, fontFace: fontFace, fontSize: fontPt, bold: col.key === 'tube', color: baseCol }]];
+              var isCellBold = col.key === 'tube' || col.key === 'condition' || (cell.kind === 'opti_mem' && cell.isModified);
+              var cellColor = cell.kind === 'empty'
+                ? theme.mutedTextColor
+                : ((cell.kind === 'opti_mem' && cell.isModified) ? cell.alertColor : theme.textColor);
+              paras = [[{ text: cell.text, fontFace: fontFace, fontSize: fontPt, bold: isCellBold, color: cellColor }]];
             }
             return ooxmlTableCell(paras, {
               align: col.align,
@@ -3860,12 +4108,22 @@
         });
 
         var totalWells = computedRows.reduce(function (s, r) { return s + r.wellCount; }, 0);
-        var footerParts = [];
-        if (model.hasAnyDilution && model.footnoteText) footerParts.push(model.footnoteText);
+        var footerRuns = [];
+        if (model.hasAnyDilution && model.dilutionLegend && model.dilutionLegend.length > 0) {
+          model.dilutionLegend.forEach(function (e, ei) {
+            if (ei > 0) footerRuns.push({ text: ', ', color: theme.mutedTextColor });
+            footerRuns.push({ text: e.symbol + ' = 1:' + e.factor, bold: true, color: e.color });
+          });
+          footerRuns.push({ text: ' working dilution' + (model.dilutionLegend.length === 1 ? '' : 's') + '   |   ', color: theme.mutedTextColor });
+        }
+        if (model.hasModifiedBuffer) {
+          footerRuns.push({ text: model.bufferName + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL', bold: true, color: model.bufferAlertColor });
+          footerRuns.push({ text: ' (buffer compensated)   |   ', color: theme.mutedTextColor });
+        }
         var dupSummaryStr = gp.autoTransferVol
           ? ('Duplicate media: ' + (gp.dmemPerWellUl * 2) + ' µL ' + mediaName + ' (auto per-well transfer)')
           : ('Duplicate load: ' + (gp.perWellMixTransferUl * 2).toFixed(1) + ' µL into ' + (gp.dmemPerWellUl * 2) + ' µL ' + mediaName);
-        footerParts.push('Total Plated Wells: ' + totalWells + ' (' + computedRows.length + ' tubes) • ' + dupSummaryStr);
+        footerRuns.push({ text: 'Total Plated Wells: ' + totalWells + ' (' + computedRows.length + ' tubes) • ' + dupSummaryStr, color: theme.mutedTextColor });
 
         var titleColor = theme.titleColor || theme.headerBg;
         var slide1Shapes = [
@@ -3873,7 +4131,7 @@
           ooxmlTextBox(3, 'Date 1', 9.7, 0.25, 3.23, 0.35, gp.experimentDate || '', { fontFace: fontFace, fontSize: 12, color: theme.mutedTextColor, align: 'right' }),
           ooxmlTextBox(4, 'Subtitle 1', 0.4, 0.64, 12.53, 0.26, subtitleText, { fontFace: fontFace, fontSize: 9.5, color: theme.mutedTextColor, align: 'left' }),
           ooxmlTableFrame(5, 'Master Mix Table', 0.4, 0.98, totalW, 5.8, colWidths1, slide1RowsXml),
-          ooxmlTextBox(6, 'Footer 1', 0.4, 7.04, 12.53, 0.28, footerParts.join('   |   '), { fontFace: fontFace, fontSize: 8.5, color: theme.mutedTextColor, align: 'left' })
+          ooxmlTextBox(6, 'Footer 1', 0.4, 7.04, 12.53, 0.28, footerRuns, { fontFace: fontFace, fontSize: 8.5, color: theme.mutedTextColor, align: 'center' })
         ].join('');
 
         var slide1Xml = wrapSlideXml('Slide 1', slide1Shapes);
@@ -3913,8 +4171,10 @@
             var wid = letter + c;
             var hit = wellLookup.get(wid);
             if (hit) {
-              rowTcs.push(ooxmlTableCell([[{ text: hit.row.tube, fontFace: fontFace, fontSize: 8, bold: true, color: 'FFFFFF' }]], {
-                align: 'center', fillColor: hit.row.color || '#3B82F6', borderColor: borderColor, borderPt: 0.5, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
+              var wellFill = hit.row.color || '#0072B2';
+              var wellInk = stripHex(getContrastTextColor(wellFill));
+              rowTcs.push(ooxmlTableCell([[{ text: hit.row.tube, fontFace: fontFace, fontSize: 8, bold: true, color: wellInk }]], {
+                align: 'center', fillColor: wellFill, borderColor: borderColor, borderPt: 0.5, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
               }));
             } else {
               rowTcs.push(ooxmlTableCell([[{ text: '', fontFace: fontFace, fontSize: 8, color: '94A3B8' }]], {
@@ -3935,8 +4195,10 @@
         computedRows.slice(0, 18).forEach(function (cr) {
           var wellsLabel = sortWellIds(cr.validWells).join(', ') || '—';
           var xferUl = cr.effectiveTransferUl != null ? cr.effectiveTransferUl : gp.perWellMixTransferUl;
+          var legFill = cr.row.color || '#0072B2';
+          var legInk = stripHex(getContrastTextColor(legFill));
           var rTcs = [
-            ooxmlTableCell([[{ text: cr.row.tube, fontFace: fontFace, fontSize: 8, bold: true, color: 'FFFFFF' }]], { align: 'center', fillColor: cr.row.color || '#3B82F6', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
+            ooxmlTableCell([[{ text: cr.row.tube, fontFace: fontFace, fontSize: 8, bold: true, color: legInk }]], { align: 'center', fillColor: legFill, borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
             ooxmlTableCell([[{ text: cr.row.condition + ' [' + wellsLabel + ']', fontFace: fontFace, fontSize: 8, color: theme.textColor }]], { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
             ooxmlTableCell([[{ text: xferUl.toFixed(1) + ' µL/well', fontFace: fontFace, fontSize: 8, color: theme.mutedTextColor }]], { align: 'center', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 })
           ].join('');
@@ -3979,7 +4241,7 @@
               });
             }
             var pTcs = [
-              ooxmlTableCell([[{ text: tierTxt, fontFace: fontFace, fontSize: 8, bold: true, color: theme.textColor }]], { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
+              ooxmlTableCell([[{ text: tierTxt, fontFace: fontFace, fontSize: 8, bold: true, color: item.color || theme.textColor }]], { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell([[{ text: item.stockConcNgUl + ' -> ' + formatConc(item.workingConcNgUl) + ' ng/µL', fontFace: fontFace, fontSize: 8, color: theme.textColor }]], { align: 'center', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell(neededParas, { align: 'center', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell(recipeParas, { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
@@ -4096,7 +4358,7 @@
           'ppt/theme/theme1.xml':
             '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
             '<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Office Theme"><a:themeElements>' +
-            '<a:clrScheme name="Office"><a:dk1><a:sysClr val="windowText" lastClr="000000"/></a:dk1><a:lt1><a:sysClr val="window" lastClr="FFFFFF"/></a:lt1><a:dk2><a:srgbClr val="44546A"/></a:dk2><a:lt2><a:srgbClr val="E7E6E6"/></a:lt2><a:accent1><a:srgbClr val="4472C4"/></a:accent1><a:accent2><a:srgbClr val="ED7D31"/></a:accent2><a:accent3><a:srgbClr val="A5A5A5"/></a:accent3><a:accent4><a:srgbClr val="FFC000"/></a:accent4><a:accent5><a:srgbClr val="5B9BD5"/></a:accent5><a:accent6><a:srgbClr val="70AD47"/></a:accent6><a:hlink><a:srgbClr val="0563C1"/></a:hlink><a:folHlink><a:srgbClr val="954F72"/></a:folHlink></a:clrScheme>' +
+            '<a:clrScheme name="CVD-Safe Office"><a:dk1><a:sysClr val="windowText" lastClr="000000"/></a:dk1><a:lt1><a:sysClr val="window" lastClr="FFFFFF"/></a:lt1><a:dk2><a:srgbClr val="1E293B"/></a:dk2><a:lt2><a:srgbClr val="F3F4F6"/></a:lt2><a:accent1><a:srgbClr val="0072B2"/></a:accent1><a:accent2><a:srgbClr val="E69F00"/></a:accent2><a:accent3><a:srgbClr val="5C677D"/></a:accent3><a:accent4><a:srgbClr val="F0E442"/></a:accent4><a:accent5><a:srgbClr val="56B4E9"/></a:accent5><a:accent6><a:srgbClr val="009E73"/></a:accent6><a:hlink><a:srgbClr val="0072B2"/></a:hlink><a:folHlink><a:srgbClr val="882255"/></a:folHlink></a:clrScheme>' +
             '<a:fontScheme name="Office"><a:majorFont><a:latin typeface="Arial"/><a:ea typeface=""/><a:cs typeface=""/></a:majorFont><a:minorFont><a:latin typeface="Arial"/><a:ea typeface=""/><a:cs typeface=""/></a:minorFont></a:fontScheme>' +
             '<a:fmtScheme name="Office"><a:fillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:fillStyleLst><a:lnStyleLst><a:ln w="9525"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="12700"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="19050"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln></a:lnStyleLst><a:effectStyleLst><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle></a:effectStyleLst><a:bgFillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:bgFillStyleLst></a:fmtScheme>' +
             '</a:themeElements></a:theme>',
@@ -4445,6 +4707,7 @@
         var notes = [];
 
         // 3. Parse Plasmid Legend & Merge into Registry first (preserving user stock concs)
+        var activePal = getActivePalette(currentGlobalParams && currentGlobalParams.colorPalette);
         var mergedPlasmids = existingPlasmids.map(function (p) { return Object.assign({}, p); });
         function findPlasmidIdx(id) {
           var low = id.toLowerCase();
@@ -4503,7 +4766,7 @@
               length_bp: bp && bp > 0 ? bp : 9000,
               stock_conc_ng_uL: 200,
               role: role,
-              color: ROW_PALETTE[mergedPlasmids.length % ROW_PALETTE.length],
+              color: role === 'filler' ? activePal.mockColor : getPaletteColor(activePal.id, mergedPlasmids.length),
               notes: 'Imported from ' + (filename || 'PowerPoint well map')
             };
             if (!bp) {
@@ -4783,7 +5046,7 @@
                 length_bp: 9000,
                 stock_conc_ng_uL: 200,
                 role: /\bfiller\b|^Empty_Vec$/i.test(tok) ? 'filler' : 'expression',
-                color: ROW_PALETTE[mergedPlasmids.length % ROW_PALETTE.length],
+                color: /\bfiller\b|^Empty_Vec$/i.test(tok) ? activePal.mockColor : getPaletteColor(activePal.id, mergedPlasmids.length),
                 notes: 'Auto-detected from well text (' + (filename || 'pptx') + ')'
               };
               mergedPlasmids.push(extra);
@@ -4848,7 +5111,11 @@
           var isHigh = /\bhigh\b/i.test(txt);
           var ngMatch = txt.match(/(\d+(?:\.\d+)?)\s*ng\b/i);
           var fracMatch = txt.match(/(\d+)\s*\/\s*(\d+)\s*dose/i);
-          var ratioMatch = txt.match(/(\d+(?:\.\d+)?)\s*:\s*(\d+(?:\.\d+)?)/);
+          var ratioChainMatch = txt.match(/\d+(?:\.\d+)?(?:\s*:\s*\d+(?:\.\d+)?){1,3}/);
+          var ratioNums = ratioChainMatch
+            ? ratioChainMatch[0].split(':').map(function (s) { return parseFloat(s.trim()); })
+            : null;
+          var hasExplicitFiller = ids.some(function (id) { return id.toLowerCase() === fillerId.toLowerCase(); });
 
           var rowData = null;
           var plainSingleCandidate = false;
@@ -4863,43 +5130,47 @@
               condition: negDisplay,
               mode: 'mock',
               platedWells: sortWellIds(grp.wells).join(', '),
-              color: '#64748b'
+              color: activePal.mockColor
             });
           } else if (nonFillers.length >= 2) {
             var pA = nonFillers[0];
             var pB = nonFillers[1];
-            var rA = ratioMatch ? (parseFloat(ratioMatch[1]) || 1) : 1;
-            var rB = ratioMatch ? (parseFloat(ratioMatch[2]) || 1) : 1;
+            var pC = nonFillers.length >= 3 ? nonFillers[2] : '';
+            var isThree = Boolean(pC);
 
-            if (nonFillers.length > 2) {
-              notes.push('Review "' + grp.display + '": found ' + nonFillers.length + ' plasmids; mapped first 2 (' + pA + ' & ' + pB + ').');
+            if (nonFillers.length > 3) {
+              notes.push('Review "' + grp.display + '": found ' + nonFillers.length + ' plasmids; mapped first 3 (' + pA + ', ' + pB + ' & ' + pC + ').');
             }
 
-            if (fracMatch) {
-              var num = parseFloat(fracMatch[1]) || 1;
-              var den = parseFloat(fracMatch[2]) || 1;
-              var frac = den > 0 ? (num / den) : 1;
-              var pObjA = mergedPlasmids[findPlasmidIdx(pA)];
-              var pObjB = mergedPlasmids[findPlasmidIdx(pB)];
-              var wA = rA * (pObjA ? pObjA.length_bp : 9000);
-              var wB = rB * (pObjB ? pObjB.length_bp : 9000);
-              var fullShareA = (wA + wB) > 0 ? targetWellNg * (wA / (wA + wB)) : targetWellNg * 0.5;
-              var anchorNg = Number((fullShareA * frac).toFixed(2));
-              rowData = makeRow({
-                uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
-                tube: '',
-                condition: grp.display,
-                mode: 'anchor_titration',
-                plasmidA: pA,
-                plasmidB: pB,
-                anchorMassPerWellNg: anchorNg,
-                ratioA: rA,
-                ratioB: rB,
-                platedWells: sortWellIds(grp.wells).join(', '),
-                color: ROW_PALETTE[(idx + 2) % ROW_PALETTE.length]
-              });
-              notes.push('Parsed "' + grp.display + '" as ' + fracMatch[1] + '/' + fracMatch[2] + ' dose anchor titration (' + pA + ' = ' + anchorNg + ' ng/well + ' + fillerId + ' filler).');
-            } else {
+            if (hasExplicitFiller && ratioNums && ratioNums.length === ids.length && ids.length <= 4 && !fracMatch) {
+              var fillerRatio = 1;
+              var nonFillerRatios = [];
+              for (var k = 0; k < ids.length; k++) {
+                var rv = ratioNums[k];
+                var cleanRv = (Number.isFinite(rv) && rv >= 0) ? rv : 1;
+                if (ids[k].toLowerCase() === fillerId.toLowerCase()) {
+                  fillerRatio = cleanRv;
+                } else {
+                  nonFillerRatios.push(cleanRv);
+                }
+              }
+              var frA = nonFillerRatios[0] != null ? nonFillerRatios[0] : 1;
+              var frB = nonFillerRatios[1] != null ? nonFillerRatios[1] : 1;
+              var frC = isThree ? (nonFillerRatios[2] != null ? nonFillerRatios[2] : 1) : 1;
+
+              var fObjA = mergedPlasmids[findPlasmidIdx(pA)];
+              var fObjB = mergedPlasmids[findPlasmidIdx(pB)];
+              var fObjC = isThree ? mergedPlasmids[findPlasmidIdx(pC)] : null;
+              var fObjF = mergedPlasmids[findPlasmidIdx(fillerId)];
+
+              var fwA = frA * (fObjA ? fObjA.length_bp : 9000);
+              var fwB = frB * (fObjB ? fObjB.length_bp : 9000);
+              var fwC = isThree ? (frC * (fObjC ? fObjC.length_bp : 9000)) : 0;
+              var fwF = fillerRatio * (fObjF ? fObjF.length_bp : 5400);
+              var wExpr = fwA + fwB + fwC;
+              var wAll = wExpr + fwF;
+              var exprNg = wAll > 0 ? Number((targetWellNg * (wExpr / wAll)).toFixed(2)) : targetWellNg;
+
               rowData = makeRow({
                 uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
                 tube: '',
@@ -4907,19 +5178,125 @@
                 mode: 'fixed_total_molar',
                 plasmidA: pA,
                 plasmidB: pB,
-                ratioA: rA,
-                ratioB: rB,
+                plasmidC: pC,
+                ratioA: frA,
+                ratioB: frB,
+                ratioC: frC,
+                fixedUseFiller: true,
+                fixedExprMassPerWellNg: exprNg,
                 platedWells: sortWellIds(grp.wells).join(', '),
-                color: ROW_PALETTE[(idx + 2) % ROW_PALETTE.length]
+                color: getPaletteColor(activePal.id, idx)
               });
-              if (Math.abs(rA - 1) < 1e-6 && Math.abs(rB - 1) < 1e-6) {
-                var listA = oneToOnePartners.get(pA) || [];
-                if (listA.indexOf(pB) === -1) listA.push(pB);
-                oneToOnePartners.set(pA, listA);
+              notes.push('Parsed "' + grp.display + '" as ' + (isThree ? '3' : '2') + '-plasmid + ' + fillerId + ' molar mix (' + exprNg + ' ng/well expression + filler).');
+            } else {
+              var getRatioAt = function (i) {
+                if (ratioNums && i < ratioNums.length && Number.isFinite(ratioNums[i]) && ratioNums[i] >= 0) {
+                  return ratioNums[i];
+                }
+                return 1;
+              };
+              var rA = getRatioAt(0);
+              var rB = getRatioAt(1);
+              var rC = isThree ? getRatioAt(2) : 1;
 
-                var listB = oneToOnePartners.get(pB) || [];
-                if (listB.indexOf(pA) === -1) listB.push(pA);
-                oneToOnePartners.set(pB, listB);
+              if (isThree && ratioNums && ratioNums.length === 2) {
+                notes.push('Review "' + grp.display + '": found 3 plasmids (' + pA + ', ' + pB + ', ' + pC + ') but only 2 ratio terms; defaulted ' + pC + ' ratio to 1.');
+              }
+
+              if (fracMatch) {
+                var num = parseFloat(fracMatch[1]) || 1;
+                var den = parseFloat(fracMatch[2]) || 1;
+                var frac = den > 0 ? (num / den) : 1;
+                var pObjA = mergedPlasmids[findPlasmidIdx(pA)];
+                var pObjB = mergedPlasmids[findPlasmidIdx(pB)];
+                var pObjC = isThree ? mergedPlasmids[findPlasmidIdx(pC)] : null;
+                var wA = rA * (pObjA ? pObjA.length_bp : 9000);
+                var wB = rB * (pObjB ? pObjB.length_bp : 9000);
+                var wC = isThree ? (rC * (pObjC ? pObjC.length_bp : 9000)) : 0;
+                var wSum = wA + wB + wC;
+                var fullShareA = wSum > 0 ? targetWellNg * (wA / wSum) : targetWellNg / (isThree ? 3 : 2);
+                var anchorNg = Number((fullShareA * frac).toFixed(2));
+                rowData = makeRow({
+                  uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
+                  tube: '',
+                  condition: grp.display,
+                  mode: 'anchor_titration',
+                  plasmidA: pA,
+                  plasmidB: pB,
+                  plasmidC: pC,
+                  anchorMassPerWellNg: anchorNg,
+                  ratioA: rA,
+                  ratioB: rB,
+                  ratioC: rC,
+                  platedWells: sortWellIds(grp.wells).join(', '),
+                  color: getPaletteColor(activePal.id, idx)
+                });
+                notes.push('Parsed "' + grp.display + '" as ' + fracMatch[1] + '/' + fracMatch[2] + ' dose anchor titration (' + pA + ' = ' + anchorNg + ' ng/well + ' + fillerId + ' filler).');
+              } else if (ngMatch) {
+                var parsedExprNg = parseFloat(ngMatch[1]) || targetWellNg;
+                var useFillerNg = parsedExprNg < targetWellNg - 0.05 || hasExplicitFiller;
+                rowData = makeRow({
+                  uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
+                  tube: '',
+                  condition: grp.display,
+                  mode: 'fixed_total_molar',
+                  plasmidA: pA,
+                  plasmidB: pB,
+                  plasmidC: pC,
+                  ratioA: rA,
+                  ratioB: rB,
+                  ratioC: rC,
+                  fixedUseFiller: useFillerNg,
+                  fixedExprMassPerWellNg: useFillerNg ? parsedExprNg : null,
+                  platedWells: sortWellIds(grp.wells).join(', '),
+                  color: getPaletteColor(activePal.id, idx)
+                });
+                if (useFillerNg) {
+                  notes.push('Parsed "' + grp.display + '" as ' + (isThree ? '3' : '2') + '-plasmid co-expression (' + parsedExprNg + ' ng/well + ' + fillerId + ' filler).');
+                }
+              } else if (hasExplicitFiller) {
+                var defExprNg = Number((targetWellNg * 0.5).toFixed(2));
+                rowData = makeRow({
+                  uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
+                  tube: '',
+                  condition: grp.display,
+                  mode: 'fixed_total_molar',
+                  plasmidA: pA,
+                  plasmidB: pB,
+                  plasmidC: pC,
+                  ratioA: rA,
+                  ratioB: rB,
+                  ratioC: rC,
+                  fixedUseFiller: true,
+                  fixedExprMassPerWellNg: defExprNg,
+                  platedWells: sortWellIds(grp.wells).join(', '),
+                  color: getPaletteColor(activePal.id, idx)
+                });
+                notes.push('Review "' + grp.display + '": ' + fillerId + ' filler detected without an explicit mass/ratio; set expression mix to ' + defExprNg + ' ng/well + filler — adjust as needed.');
+              } else {
+                rowData = makeRow({
+                  uid: 'pptx_' + idx + '_' + Math.random().toString(36).slice(2, 6),
+                  tube: '',
+                  condition: grp.display,
+                  mode: 'fixed_total_molar',
+                  plasmidA: pA,
+                  plasmidB: pB,
+                  plasmidC: pC,
+                  ratioA: rA,
+                  ratioB: rB,
+                  ratioC: rC,
+                  platedWells: sortWellIds(grp.wells).join(', '),
+                  color: getPaletteColor(activePal.id, idx)
+                });
+                if (!isThree && Math.abs(rA - 1) < 1e-6 && Math.abs(rB - 1) < 1e-6) {
+                  var listA = oneToOnePartners.get(pA) || [];
+                  if (listA.indexOf(pB) === -1) listA.push(pB);
+                  oneToOnePartners.set(pA, listA);
+
+                  var listB = oneToOnePartners.get(pB) || [];
+                  if (listB.indexOf(pA) === -1) listB.push(pA);
+                  oneToOnePartners.set(pB, listB);
+                }
               }
             }
           } else if (nonFillers.length === 1) {
@@ -4933,8 +5310,8 @@
               if (massNg > targetWellNg + 0.1) {
                 notes.push('Note: "' + grp.display + '" specifies ' + massNg + ' ng/well (above global DNA/Well = ' + targetWellNg + ' ng).');
               }
-            } else if (ratioMatch && parseFloat(ratioMatch[1]) === 1 && parseFloat(ratioMatch[2]) >= 10) {
-              var fold = parseFloat(ratioMatch[2]);
+            } else if (ratioNums && ratioNums.length === 2 && ratioNums[0] === 1 && ratioNums[1] >= 10) {
+              var fold = ratioNums[1];
               massNg = Number((targetWellNg / fold).toFixed(4));
               notes.push('Parsed "' + grp.display + '" as 1:' + fold + ' diluted mass (' + massNg + ' ng/well + ' + fillerId + ' filler).');
             } else if (isLow) {
@@ -4955,7 +5332,7 @@
               plasmidA: pSingle,
               singleMassPerWellNg: massNg,
               platedWells: sortWellIds(grp.wells).join(', '),
-              color: isCalibrator ? (isHigh ? '#d97706' : '#f59e0b') : ROW_PALETTE[(idx + 2) % ROW_PALETTE.length]
+              color: isCalibrator ? (isHigh ? activePal.calibratorHigh : activePal.calibratorLow) : getPaletteColor(activePal.id, idx)
             });
           } else {
             // Unrecognized well text -> fallback to mock row with review note
@@ -4965,7 +5342,7 @@
               condition: grp.display,
               mode: 'mock',
               platedWells: sortWellIds(grp.wells).join(', '),
-              color: '#64748b'
+              color: activePal.mockColor
             });
             notes.push('Review "' + grp.display + '": could not identify a plasmid ID; imported as Mock placeholder.');
           }
@@ -5025,7 +5402,10 @@
         rowsOut.forEach(function (r) {
           if (r.plasmidA) pushRef(r.plasmidA);
           if (r.plasmidB) pushRef(r.plasmidB);
-          if (r.mode === 'mock' || r.mode === 'single_filler' || r.mode === 'anchor_titration') pushRef(fillerId);
+          if (r.plasmidC) pushRef(r.plasmidC);
+          if (r.mode === 'mock' || r.mode === 'single_filler' || r.mode === 'anchor_titration' || (r.mode === 'fixed_total_molar' && r.fixedUseFiller)) {
+            pushRef(fillerId);
+          }
         });
 
         var orderedNonFillers = [];
@@ -5073,7 +5453,7 @@
       }
 
       /* ======================================================================
-         5. 22-Column _wellmap.txt CSV Exporter
+         5. 24-Column _wellmap.txt CSV Exporter
          ====================================================================== */
       function csvEscape(val) {
         var s = String(val == null ? '' : val);
@@ -5122,6 +5502,7 @@
           var preferred = [];
           if (cr.row.plasmidA) preferred.push(cr.row.plasmidA);
           if (cr.row.plasmidB) preferred.push(cr.row.plasmidB);
+          if (cr.row.plasmidC) preferred.push(cr.row.plasmidC);
           preferred = preferred.concat(plasmidOrder);
 
           var seen = new Set();
@@ -5140,6 +5521,8 @@
           var m1 = nonFillers[0] ? nonFillers[0].deliveredNg.toFixed(1) : '0.0';
           var p2 = nonFillers[1] ? nonFillers[1].id : 'none';
           var m2 = nonFillers[1] ? nonFillers[1].deliveredNg.toFixed(1) : '0.0';
+          var p3 = nonFillers[2] ? nonFillers[2].id : 'none';
+          var m3 = nonFillers[2] ? nonFillers[2].deliveredNg.toFixed(1) : '0.0';
           var fillerDelivered = (cr.cells[fillerId] ? cr.cells[fillerId].deliveredPerWellNg : 0).toFixed(1);
 
           var mixTotalStr = cr.totalTubeVolUl.toFixed(1);
@@ -5156,7 +5539,7 @@
           ].filter(function (x) { return x && x.trim().length > 0; });
 
           var rowArr = [
-            entry.well, p1, m1, p2, m2, fillerDelivered,
+            entry.well, p1, m1, p2, m2, p3, m3, fillerDelivered,
             gp.cellLine, gp.passage, gp.reagent, meta.hoursPostTransfection,
             labelStr, meta.imagingDate, mixTotalStr, mixAddedStr, reagentInWellStr,
             meta.snapDye, meta.snapDyeStockUm, meta.snapDyeFinalUm, meta.snapLabelMin,
@@ -5184,8 +5567,9 @@
                 globalParams: Object.assign({}, base.globalParams, parsed.globalParams),
                 plasmids: parsed.plasmids,
                 activePlasmidIds: Array.isArray(parsed.activePlasmidIds) ? parsed.activePlasmidIds : base.activePlasmidIds,
-                rows: parsed.rows,
+                rows: parsed.rows.map(function (r) { return makeRow(r); }),
                 tableStyle: Object.assign({}, base.tableStyle, parsed.tableStyle || {}, {
+                  theme: resolveTableTheme(parsed.tableStyle && parsed.tableStyle.theme).id,
                   showColumns: Object.assign({}, base.tableStyle.showColumns, (parsed.tableStyle && parsed.tableStyle.showColumns) || {})
                 }),
                 wellmapMetadata: Object.assign({}, base.wellmapMetadata, parsed.wellmapMetadata || {})
@@ -5256,7 +5640,58 @@
         document.getElementById('gp_globalAutoDilution').checked = !!gp.globalAutoDilution;
         document.getElementById('gp_optiMemCompensation').checked = !!gp.optiMemCompensation;
         syncGlobalSelectOptions();
+        renderPlatePaletteControls();
         refreshGlobalSummaryBadges();
+      }
+
+      function renderPlatePaletteControls() {
+        var pal = getActivePalette(state.globalParams.colorPalette);
+        state.globalParams.colorPalette = pal.id;
+        var sel = document.getElementById('platePaletteSelect');
+        if (sel) sel.value = pal.id;
+        var prev = document.getElementById('platePalettePreview');
+        if (prev) {
+          prev.innerHTML = pal.preview.map(function (c) {
+            return '<span class="palette-swatch-chip" style="background:' + escapeHtml(c) + ';"></span>';
+          }).join('');
+        }
+      }
+
+      function applyColorPaletteToState(paletteId) {
+        var pal = getActivePalette(paletteId);
+        state.globalParams.colorPalette = pal.id;
+        var exprIdx = 0;
+        state.plasmids.forEach(function (p) {
+          if (p.id === state.globalParams.fillerPlasmidId || p.role === 'filler') {
+            p.color = pal.mockColor;
+          } else {
+            p.color = pal.colors[exprIdx % pal.colors.length];
+            exprIdx++;
+          }
+        });
+        var rowColorIdx = 0;
+        state.rows.forEach(function (r) {
+          if (r.mode === 'mock') {
+            r.color = pal.mockColor;
+          } else if (r.mode === 'single_filler') {
+            var pObj = state.plasmids.find(function (p) { return p.id === r.plasmidA; });
+            var isCal = (pObj && pObj.role === 'calibrator') || /\bcalibrator\b|\+\s*ctrl/i.test(r.condition || '');
+            if (isCal) {
+              r.color = /\bhigh\b/i.test(r.condition || '') || r.singleMassPerWellNg >= state.globalParams.targetDnaPerWellNg - 1 ? pal.calibratorHigh : pal.calibratorLow;
+            } else {
+              r.color = pal.colors[rowColorIdx % pal.colors.length];
+              rowColorIdx++;
+            }
+          } else {
+            r.color = pal.colors[rowColorIdx % pal.colors.length];
+            rowColorIdx++;
+          }
+        });
+        renderPlasmidChips();
+        if (registryExpanded) renderRegistryEditorTable();
+        renderPlatePaletteControls();
+        recalculateDerivedOutputs(true);
+        showToast('Applied ' + pal.name + ' colorblind-safe palette', '🎨');
       }
 
       function syncGlobalSelectOptions() {
@@ -5383,26 +5818,56 @@
         }
 
         if (r.mode === 'fixed_total_molar' || r.mode === 'anchor_titration') {
+          var hasC = Boolean(r.plasmidC);
           var pA = nonFillers.map(function (p) { return '<option value="' + escapeHtml(p.id) + '" ' + (p.id === r.plasmidA ? 'selected' : '') + '>' + escapeHtml(p.id) + '</option>'; }).join('');
           var pB = nonFillers.map(function (p) { return '<option value="' + escapeHtml(p.id) + '" ' + (p.id === r.plasmidB ? 'selected' : '') + '>' + escapeHtml(p.id) + '</option>'; }).join('');
-          var anchorInput = r.mode === 'anchor_titration'
-            ? '<div class="input-wrap" style="padding:2px 5px;border-color:rgba(139,213,202,0.45);width:90px;" title="Fixed per-well mass for Plasmid A"><span class="ctl-unit" style="margin:0 3px 0 0;color:var(--ctp-teal);">A:</span><input type="number" step="0.5" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="anchorMassPerWellNg" value="' + r.anchorMassPerWellNg + '"><span class="ctl-unit">ng</span></div>'
+          var pC = hasC
+            ? '<option value="">— None</option>' + nonFillers.map(function (p) { return '<option value="' + escapeHtml(p.id) + '" ' + (p.id === r.plasmidC ? 'selected' : '') + '>' + escapeHtml(p.id) + '</option>'; }).join('')
             : '';
-          var quickPills = QUICK_RATIOS.map(function (pair) {
-            var sel = (r.ratioA === pair[0] && r.ratioB === pair[1]);
-            return '<button type="button" class="ratio-pill-btn ' + (sel ? 'selected' : '') + '" data-row-uid="' + escapeHtml(r.uid) + '" data-quick-ratio="' + pair[0] + ':' + pair[1] + '">' + pair[0] + ':' + pair[1] + '</button>';
-          }).join('');
+          var plasmidCBlock = hasC
+            ? '<span style="color:var(--ctp-overlay1);">+</span>' +
+              '<select class="cell-select" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="plasmidC" style="font-size:11px;padding:2px 4px;">' + pC + '</select>' +
+              '<button type="button" class="ratio-pill-btn" data-row-uid="' + escapeHtml(r.uid) + '" data-toggle-plasmid-c="remove" title="Remove 3rd plasmid" style="padding:1px 5px;color:var(--ctp-red);">×</button>'
+            : '<button type="button" class="ratio-pill-btn" data-row-uid="' + escapeHtml(r.uid) + '" data-toggle-plasmid-c="add" title="Add a 3rd co-expressed plasmid (A + B + C)">+ 3rd</button>';
+
+          var ratioCInput = hasC
+            ? '<span style="color:var(--ctp-subtext0);font-weight:700;">:</span>' +
+              '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioC" value="' + (r.ratioC != null ? r.ratioC : 1) + '" style="width:36px;text-align:center;">'
+            : '';
+
+          var extraMassControl = '';
+          if (r.mode === 'anchor_titration') {
+            extraMassControl = '<div class="input-wrap" style="padding:2px 5px;border-color:rgba(68,212,192,0.5);width:90px;" title="Fixed per-well mass for Plasmid A; B' + (hasC ? ' & C are' : ' is') + ' scaled by molar ratio and remainder topped up with ' + escapeHtml(gp.fillerPlasmidId) + '"><span class="ctl-unit" style="margin:0 3px 0 0;color:var(--ctp-teal);">A:</span><input type="number" step="0.5" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="anchorMassPerWellNg" value="' + r.anchorMassPerWellNg + '"><span class="ctl-unit">ng</span></div>';
+          } else {
+            var exprMassVal = r.fixedExprMassPerWellNg != null ? r.fixedExprMassPerWellNg : Math.round(gp.targetDnaPerWellNg * 0.5);
+            extraMassControl = '<label class="chk-label" style="font-size:10px;" title="Cap combined expression DNA per well and fill the remainder with ' + escapeHtml(gp.fillerPlasmidId) + '"><input type="checkbox" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="fixedUseFiller" ' + (r.fixedUseFiller ? 'checked' : '') + '>+ Filler</label>' +
+              (r.fixedUseFiller
+                ? '<div class="input-wrap" style="padding:2px 5px;border-color:rgba(68,212,192,0.5);width:94px;" title="Combined expression DNA per well (remainder filled with ' + escapeHtml(gp.fillerPlasmidId) + ')"><span class="ctl-unit" style="margin:0 3px 0 0;color:var(--ctp-teal);">Mix:</span><input type="number" step="1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="fixedExprMassPerWellNg" value="' + exprMassVal + '"><span class="ctl-unit">ng</span></div>'
+                : '');
+          }
+
+          var quickPills = hasC
+            ? QUICK_RATIOS_3.map(function (t) {
+                var sel = (r.ratioA === t[0] && r.ratioB === t[1] && r.ratioC === t[2]);
+                return '<button type="button" class="ratio-pill-btn ' + (sel ? 'selected' : '') + '" data-row-uid="' + escapeHtml(r.uid) + '" data-quick-ratio="' + t[0] + ':' + t[1] + ':' + t[2] + '">' + t[0] + ':' + t[1] + ':' + t[2] + '</button>';
+              }).join('')
+            : QUICK_RATIOS.map(function (pair) {
+                var sel = (r.ratioA === pair[0] && r.ratioB === pair[1]);
+                return '<button type="button" class="ratio-pill-btn ' + (sel ? 'selected' : '') + '" data-row-uid="' + escapeHtml(r.uid) + '" data-quick-ratio="' + pair[0] + ':' + pair[1] + '">' + pair[0] + ':' + pair[1] + '</button>';
+              }).join('');
 
           return '<div>' +
             '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:4px;">' +
             '<select class="cell-select" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="plasmidA" style="font-size:11px;padding:2px 4px;">' + pA + '</select>' +
             '<span style="color:var(--ctp-overlay1);">+</span>' +
             '<select class="cell-select" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="plasmidB" style="font-size:11px;padding:2px 4px;">' + pB + '</select>' +
+            plasmidCBlock +
             '<div style="display:inline-flex;align-items:center;gap:2px;background:var(--ctp-surface0);border:1px solid var(--ctp-surface1);border-radius:5px;padding:2px 4px;">' +
               '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioA" value="' + r.ratioA + '" style="width:36px;text-align:center;">' +
               '<span style="color:var(--ctp-subtext0);font-weight:700;">:</span>' +
               '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioB" value="' + r.ratioB + '" style="width:36px;text-align:center;">' +
-            '</div>' + anchorInput + '</div>' +
+              ratioCInput +
+            '</div>' + extraMassControl + '</div>' +
             '<div class="ratio-pills">' + quickPills + '</div>' +
             '</div>';
         }
@@ -5476,7 +5941,7 @@
           var modeOpts = [
             ['mock', 'Mock (Filler Only)'],
             ['single_filler', 'Single + Filler'],
-            ['fixed_total_molar', 'Fixed Total Molar (A:B)'],
+            ['fixed_total_molar', 'Fixed Total Molar (A:B[:C])'],
             ['anchor_titration', 'Anchor Titration + Filler'],
             ['direct_mass', 'Direct Mass Entry']
           ].map(function (m) {
@@ -5484,7 +5949,7 @@
           }).join('');
 
           var plasmidTds = activePlasmids.map(function (p) {
-            return '<td class="mono" style="text-align:center;" data-calc-uid="' + escapeHtml(r.uid) + '" data-calc-col="plasmid:' + escapeHtml(p.id) + '"></td>';
+            return '<td class="mono" style="text-align:center;white-space:nowrap;" data-calc-uid="' + escapeHtml(r.uid) + '" data-calc-col="plasmid:' + escapeHtml(p.id) + '"></td>';
           }).join('');
 
           return '<tr data-tr-uid="' + escapeHtml(r.uid) + '" class="' + (hasErr ? 'row-error' : '') + '">' +
@@ -5493,7 +5958,7 @@
               '<input type="text" class="cell-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="tube" value="' + escapeHtml(r.tube) + '" style="width:52px;text-align:center;font-weight:700;">' +
             '</div></td>' +
             '<td><input type="text" class="cell-input" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="condition" value="' + escapeHtml(r.condition) + '" style="width:160px;"></td>' +
-            '<td style="min-width:255px;">' +
+            '<td style="min-width:270px;">' +
               '<div style="display:flex;flex-direction:column;gap:5px;">' +
                 '<select class="cell-select" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="mode" style="width:fit-content;font-size:11px;padding:2px 5px;">' + modeOpts + '</select>' +
                 renderModeConfigHtml(cr) +
@@ -5587,8 +6052,12 @@
                 return '<option value="' + val + '"' + (ovVal === val ? ' selected' : '') + '>' + lbl + '</option>';
               }).join('');
 
+            var volTxt = (isSubMin ? '⚠ ' : '') + cell.vPipetteUl.toFixed(2) + ' µL' + (sym ? '<sup style="margin-left:1px;">' + escapeHtml(sym) + '</sup>' : '');
+            var volDecor = isSubMin
+              ? 'border-bottom:2px solid var(--ctp-red);display:inline-block;'
+              : (cell.isDiluted ? 'border-bottom:1px dashed var(--ctp-peach);display:inline-block;' : '');
             pEl.innerHTML =
-              '<div style="font-weight:700;color:' + cColor + ';">' + cell.vPipetteUl.toFixed(2) + ' µL' + (sym ? '<sup style="margin-left:1px;">' + escapeHtml(sym) + '</sup>' : '') + '</div>' +
+              '<div style="font-weight:700;color:' + cColor + ';' + volDecor + '">' + volTxt + '</div>' +
               '<div style="font-size:10px;color:var(--ctp-subtext0);">(' + cell.massNg.toFixed(1) + ' ng)</div>' +
               '<select class="' + selCls + '" data-dil-select-uid="' + escapeHtml(uid) + '" data-dil-select-pid="' + escapeHtml(p.id) + '" title="Select Auto or override dilution tier for this cell">' + optionsHtml + '</select>';
           });
@@ -5734,13 +6203,15 @@
             var hit = wellLookup.get(wid) || [];
             var primary = hit[0];
             var conflict = hit.length > 1;
+            var ink = primary ? getContrastTextColor(primary.row.color) : '';
+            var shadow = ink === '#FFFFFF' ? '0 1px 2px rgba(0,0,0,0.45)' : 'none';
             var styleAttr = primary
-              ? 'style="background:' + escapeHtml(primary.row.color) + ';border-color:' + (conflict ? '#ed8796' : escapeHtml(primary.row.color)) + ';"'
+              ? 'style="background:' + escapeHtml(primary.row.color) + ';color:' + ink + ';text-shadow:' + shadow + ';border-color:' + (conflict ? 'var(--ctp-red)' : escapeHtml(primary.row.color)) + ';"'
               : '';
             var uidAttr = primary
               ? ('data-well-uid="' + escapeHtml(primary.row.uid) + '"' + (conflict ? ' data-well-conflict="1"' : ''))
               : '';
-            var cls = 'well-btn' + (primary ? ' assigned' : '');
+            var cls = 'well-btn' + (primary ? ' assigned' : '') + (conflict ? ' conflict' : '');
             var mainTxt = primary ? escapeHtml(primary.row.tube) : wid;
             var subTxt = primary ? '<span class="well-sub">' + (conflict ? ('!×' + hit.length) : wid) + '</span>' : '';
             cells += '<button type="button" class="' + cls + '" data-well-id="' + wid + '" ' + uidAttr + ' ' + styleAttr + '>' + mainTxt + subTxt + '</button>';
@@ -5783,7 +6254,7 @@
 
           return '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">' +
             '<div style="display:flex;align-items:center;gap:8px;">' +
-              '<span style="padding:2px 7px;border-radius:4px;font-weight:700;color:#fff;background:' + escapeHtml(cr.row.color) + ';">' + hoveredWell + ' · ' + escapeHtml(cr.row.tube) + '</span>' +
+              '<span style="padding:2px 7px;border-radius:4px;font-weight:700;color:' + getContrastTextColor(cr.row.color) + ';background:' + escapeHtml(cr.row.color) + ';">' + hoveredWell + ' · ' + escapeHtml(cr.row.tube) + '</span>' +
               '<strong>' + escapeHtml(cr.row.condition) + '</strong>' +
               (matches.length > 1 ? '<span class="val-badge error" style="margin:0;">Well conflict</span>' : '') +
             '</div>' +
@@ -5797,7 +6268,7 @@
 
       function syncExportControlsFromState() {
         var st = state.tableStyle;
-        if (!THEME_PRESETS[st.theme]) st.theme = 'classic_slate';
+        st.theme = resolveTableTheme(st.theme).id;
         document.querySelectorAll('[data-theme]').forEach(function (btn) {
           btn.classList.toggle('active', btn.getAttribute('data-theme') === st.theme);
         });
@@ -5871,6 +6342,7 @@
 
       function fullRender() {
         syncGlobalInputsFromState();
+        renderPlatePaletteControls();
         renderPlasmidChips();
         if (registryExpanded) renderRegistryEditorTable();
         syncExportControlsFromState();
@@ -6134,8 +6606,9 @@
               globalParams: Object.assign({}, base.globalParams, parsed.globalParams),
               plasmids: parsed.plasmids,
               activePlasmidIds: Array.isArray(parsed.activePlasmidIds) ? parsed.activePlasmidIds : parsed.plasmids.map(function (p) { return p.id; }),
-              rows: parsed.rows,
+              rows: parsed.rows.map(function (r) { return makeRow(r); }),
               tableStyle: Object.assign({}, base.tableStyle, parsed.tableStyle || {}, {
+                theme: resolveTableTheme(parsed.tableStyle && parsed.tableStyle.theme).id,
                 showColumns: Object.assign({}, base.tableStyle.showColumns, (parsed.tableStyle && parsed.tableStyle.showColumns) || {})
               }),
               wellmapMetadata: Object.assign({}, base.wellmapMetadata, parsed.wellmapMetadata || {})
@@ -6433,6 +6906,7 @@
           return;
         }
         errEl.textContent = '';
+        var addPal = getActivePalette(state.globalParams.colorPalette);
         state.plasmids.push({
           id: nid,
           shortLabel: nshort || nid,
@@ -6440,7 +6914,7 @@
           length_bp: nlen,
           stock_conc_ng_uL: nconc,
           role: nrole,
-          color: ROW_PALETTE[state.plasmids.length % ROW_PALETTE.length]
+          color: nrole === 'filler' ? addPal.mockColor : getPaletteColor(addPal.id, state.plasmids.length)
         });
         state.activePlasmidIds.push(nid);
         document.getElementById('newPlasmidId').value = '';
@@ -6465,7 +6939,7 @@
           mode: 'fixed_total_molar',
           plasmidA: nonFillers[0] ? nonFillers[0].id : '',
           plasmidB: (nonFillers[1] || nonFillers[0]) ? (nonFillers[1] || nonFillers[0]).id : '',
-          color: ROW_PALETTE[state.rows.length % ROW_PALETTE.length]
+          color: getPaletteColor(state.globalParams.colorPalette, state.rows.length)
         }));
         selectedBrushUid = newUid;
         recalculateDerivedOutputs(true);
@@ -6503,14 +6977,15 @@
         var field = el.getAttribute('data-row-field');
         if (!field) return;
 
-        if (field === 'singleMassPerWellNg' || field === 'anchorMassPerWellNg' || field === 'ratioA' || field === 'ratioB') {
+        if (field === 'singleMassPerWellNg' || field === 'anchorMassPerWellNg' || field === 'fixedExprMassPerWellNg' || field === 'ratioA' || field === 'ratioB' || field === 'ratioC') {
           row[field] = parseFloat(el.value) || 0;
           // Clear quick ratio button highlight cleanly if manually edited
-          if (field === 'ratioA' || field === 'ratioB') {
+          if (field === 'ratioA' || field === 'ratioB' || field === 'ratioC') {
             var tr = el.closest('tr');
             if (tr) {
+              var curRatioKey = row.plasmidC ? (row.ratioA + ':' + row.ratioB + ':' + row.ratioC) : (row.ratioA + ':' + row.ratioB);
               tr.querySelectorAll('[data-quick-ratio]').forEach(function (b) {
-                b.classList.toggle('selected', b.getAttribute('data-quick-ratio') === (row.ratioA + ':' + row.ratioB));
+                b.classList.toggle('selected', b.getAttribute('data-quick-ratio') === curRatioKey);
               });
             }
           }
@@ -6548,14 +7023,19 @@
           if (!row.plasmidA && nonFillers[0]) row.plasmidA = nonFillers[0].id;
           if (!row.plasmidB && (nonFillers[1] || nonFillers[0])) row.plasmidB = (nonFillers[1] || nonFillers[0]).id;
           recalculateDerivedOutputs(true);
-        } else if (field === 'plasmidA' || field === 'plasmidB' || field === 'matchRefPartnerId' || field === 'directInputUnit') {
+        } else if (field === 'plasmidA' || field === 'plasmidB' || field === 'plasmidC' || field === 'matchRefPartnerId' || field === 'directInputUnit') {
           row[field] = el.value;
           recalculateDerivedOutputs(true);
-        } else if (field === 'matchRefMode' || field === 'directAutoFillFiller') {
+        } else if (field === 'matchRefMode' || field === 'directAutoFillFiller' || field === 'fixedUseFiller') {
           row[field] = el.checked;
           if (field === 'matchRefMode' && !row.matchRefPartnerId) {
             var other = state.plasmids.find(function (p) { return p.id !== state.globalParams.fillerPlasmidId && p.id !== row.plasmidA; });
             if (other) row.matchRefPartnerId = other.id;
+          }
+          if (field === 'fixedUseFiller' && el.checked) {
+            if (!Number.isFinite(row.fixedExprMassPerWellNg) || row.fixedExprMassPerWellNg <= 0) {
+              row.fixedExprMassPerWellNg = Math.round(state.globalParams.targetDnaPerWellNg * 0.5);
+            }
           }
           recalculateDerivedOutputs(true);
         }
@@ -6570,6 +7050,28 @@
           else if (ea === 'import_pptx') document.getElementById('pptxFileInput').click();
           return;
         }
+        var toggleCBtn = e.target.closest('[data-toggle-plasmid-c]');
+        if (toggleCBtn) {
+          var tcUid = toggleCBtn.getAttribute('data-row-uid');
+          var tcAction = toggleCBtn.getAttribute('data-toggle-plasmid-c');
+          var tcRow = state.rows.find(function (r) { return r.uid === tcUid; });
+          if (tcRow) {
+            if (tcAction === 'add') {
+              var nonFillersC = state.plasmids.filter(function (p) { return p.id !== state.globalParams.fillerPlasmidId; });
+              var pickC = nonFillersC.find(function (p) { return p.id !== tcRow.plasmidA && p.id !== tcRow.plasmidB; }) || nonFillersC[2] || nonFillersC[0];
+              if (!pickC) {
+                showToast('Add a non-filler plasmid in the Plasmid Registry first.', '⚠️', true);
+                return;
+              }
+              tcRow.plasmidC = pickC.id;
+              if (!Number.isFinite(tcRow.ratioC) || tcRow.ratioC <= 0) tcRow.ratioC = 1;
+            } else if (tcAction === 'remove') {
+              tcRow.plasmidC = '';
+            }
+            recalculateDerivedOutputs(true);
+          }
+          return;
+        }
         var ratioBtn = e.target.closest('[data-quick-ratio]');
         if (ratioBtn) {
           var rUid = ratioBtn.getAttribute('data-row-uid');
@@ -6578,6 +7080,7 @@
           if (rRow) {
             rRow.ratioA = parseFloat(parts[0]);
             rRow.ratioB = parseFloat(parts[1]);
+            if (parts.length >= 3) rRow.ratioC = parseFloat(parts[2]);
             recalculateDerivedOutputs(true);
           }
           return;
@@ -6605,7 +7108,7 @@
             dup.tube = orig.tube + 'b';
             dup.condition = orig.condition + ' (copy)';
             dup.platedWells = '';
-            dup.color = ROW_PALETTE[(state.rows.length + 1) % ROW_PALETTE.length];
+            dup.color = getPaletteColor(state.globalParams.colorPalette, state.rows.length + 1);
             state.rows.splice(idx + 1, 0, dup);
             selectedBrushUid = dup.uid;
             recalculateDerivedOutputs(true);
@@ -6617,7 +7120,20 @@
         }
       });
 
-      // Interactive 96-Well Plate listeners
+      // Interactive Plate Map & CVD Palette listeners
+      var platePaletteSel = document.getElementById('platePaletteSelect');
+      if (platePaletteSel) {
+        platePaletteSel.addEventListener('change', function (e) {
+          applyColorPaletteToState(e.target.value);
+        });
+      }
+      var btnApplyPal = document.getElementById('btnApplyPlatePalette');
+      if (btnApplyPal && platePaletteSel) {
+        btnApplyPal.addEventListener('click', function () {
+          applyColorPaletteToState(platePaletteSel.value);
+        });
+      }
+
       var brushBarEl = document.getElementById('plateBrushBar');
       brushBarEl.addEventListener('click', function (e) {
         if (e.target.closest && e.target.closest('[data-brush-color-uid]')) return;
@@ -6646,8 +7162,11 @@
         var tblSwatch = builderTbody.querySelector('input[data-row-uid="' + CSS.escape(uid) + '"][data-row-field="color"]');
         if (tblSwatch) tblSwatch.value = row.color;
         plateGrid.querySelectorAll('[data-well-uid="' + CSS.escape(uid) + '"]').forEach(function (wBtn) {
+          var ink = getContrastTextColor(row.color);
           wBtn.style.background = row.color;
-          wBtn.style.borderColor = wBtn.hasAttribute('data-well-conflict') ? '#ed8796' : row.color;
+          wBtn.style.color = ink;
+          wBtn.style.textShadow = ink === '#FFFFFF' ? '0 1px 2px rgba(0,0,0,0.45)' : 'none';
+          wBtn.style.borderColor = wBtn.hasAttribute('data-well-conflict') ? 'var(--ctp-red)' : row.color;
         });
         persistState();
       });

@@ -19,9 +19,9 @@ Built for wet-lab researchers: runs completely offline via `file://` in any mode
 Each tube row supports five real-time calculation modes:
 1. **Mock (Filler Only):** 100% empty-vector filler to match total DNA mass per tube.
 2. **Single + Filler:** Fixed per-well DNA mass (`ng/well`) or **Match 1:1** molar dose equivalence to a paired co-expression control, automatically topped up with filler DNA.
-3. **Fixed Total Molar (`A:B`):** Splits total DNA proportionally by construct length (`bp`) so exact molar stoichiometry $r_A : r_B$ is maintained:
-   $$m_A = M_{\text{total}} \cdot \frac{r_A L_A}{r_A L_A + r_B L_B}, \qquad m_B = M_{\text{total}} - m_A$$
-4. **Anchor Titration + Filler:** Holds Plasmid A constant at a fixed mass while titrating Plasmid B across molar ratios (`1:1`, `3:1`, `5:1`, `10:1`, `20:1`, `40:1`, or custom), filling the remainder with empty vector.
+3. **Fixed Total Molar (`A:B[:C]`):** Splits total DNA (or a capped expression mix topped up with `+ Filler`) proportionally by construct length (`bp`) across 2 or 3 co-expressed plasmids (`A:B` or `A:B:C`, up to 4 plasmids total with filler) so exact molar stoichiometry $r_A : r_B (: r_C)$ is maintained:
+   $$m_i = M_{\text{expr}} \cdot \frac{r_i L_i}{\sum_j r_j L_j}$$
+4. **Anchor Titration + Filler:** Holds Plasmid A constant at a fixed mass while titrating Plasmid B (and optional Plasmid C) across molar ratios (`1:1`, `3:1`, `5:1`, `10:1`, `20:1`, `40:1`, or `10:10:1` / custom), filling the remainder with empty vector (up to 4 plasmids total).
 5. **Direct Mass Entry:** Manual per-well or per-tube `ng` entry with optional automatic filler balancing.
 
 ### 3. Minimal-Waste Multi-Tier Working Dilution Solver & Buffer Compensation
@@ -30,11 +30,12 @@ Each tube row supports five real-time calculation modes:
 - **Buffer Compensation:** Automatically subtracts extra aqueous volume introduced by diluted plasmid stocks from the complexation buffer so total mix volume stays constant across all tubes.
 
 ### 4. Interactive Plate Map, PowerPoint Export & `.pptx` Well-Map Import
-- **Custom tube & well colors:** Pick any color for a tube/condition directly from either the Master Mix Reaction Builder or the Interactive Plate Map brush bar to repaint assigned wells and `.pptx` legends live.
-- **Copy for PowerPoint (`Cmd+V` / `Ctrl+V`):** Copies rich inline-CSS HTML tables across **8 colorways** (*Classic Slate*, *Midnight Navy*, *Slate Blue*, *Royal Lavender*, *Soft Wisteria*, *Dusty Rose*, *Sakura Blush*, and *Monochrome*) with optional 2-line stacked cells and superscript dilution marks (`†`/`‡`/`§`) that paste directly as native editable PowerPoint tables.
+- **Colorblind-Safe Palettes & Automatic Contrast Ink:** Choose from **6 scientifically verified CVD-safe condition palettes** (*Viridis* default, *Okabe–Ito (CUD)*, *Paul Tol Vibrant/Muted*, *Plasma*, *Cividis*, and *Batlow*) in the Plate Map header to recolor tubes and plasmids for protanopia, deuteranopia, tritanopia, and grayscale readability. Well tiles, inspector badges, and `.pptx` exports automatically compute WCAG-AA contrast ink (dark or white text) for every color, paired with redundant non-color cues (icons `✔`/`⚠`/`✖`, superscripts `†`/`‡`/`§`, dashed/solid borders, and striped conflict wells).
+- **Custom tube & well colors:** Pick any custom color for a tube/condition directly from either the Master Mix Reaction Builder or the Interactive Plate Map brush bar to repaint assigned wells and `.pptx` legends live.
+- **Copy for PowerPoint (`Cmd+V` / `Ctrl+V`):** Copies rich inline-CSS HTML tables across **8 WCAG-AA CVD-safe colorways** (*Viridis*, *Okabe–Ito Blue*, *Cividis*, *Plasma*, *Paul Tol Teal*, *Batlow*, *Paul Tol Wine*, and *Monochrome*) with optional 2-line stacked cells and superscript dilution marks (`†`/`‡`/`§`) that paste directly as native editable PowerPoint tables.
 - **Standalone `.pptx` Generator:** Pure-JS OOXML generator exports a 2-slide 16:9 presentation containing the formatted master mix table, dynamic `6–96` well plate map, condition legend, and working dilution prep recipes.
 - **Offline `.pptx` Well-Map Importer:** Drag & drop any `6–96` well plate map `.pptx` onto the page to extract plate layout, construct legend (`bp` sizes), metadata, and transfection conditions.
-- **Plate CSV (`_wellmap.txt`) & JSON Persistence:** Exports a 22-column well-level CSV log (`well`, `plasmid_1`, `mass_ng_1`, `plasmid_2`, `mass_ng_2`, `filler_ng`, etc.) and auto-saves workspace state to browser `localStorage` plus JSON import/export.
+- **Plate CSV (`_wellmap.txt`) & JSON Persistence:** Exports a 24-column well-level CSV log (`well`, `plasmid_1`, `mass_ng_1`, `plasmid_2`, `mass_ng_2`, `plasmid_3`, `mass_ng_3`, `filler_ng`, etc.) and auto-saves workspace state to browser `localStorage` plus JSON import/export.
 
 ---
 
