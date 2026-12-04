@@ -958,6 +958,23 @@
       color: var(--ctp-crust);
     }
 
+    .ctl-input.ratio-num-input {
+      width: auto;
+      min-width: 3.4ch;
+      max-width: 14ch;
+      field-sizing: content;
+      text-align: center;
+      padding: 0 3px;
+      flex: 0 0 auto;
+      -moz-appearance: textfield;
+      appearance: textfield;
+    }
+    .ctl-input.ratio-num-input::-webkit-outer-spin-button,
+    .ctl-input.ratio-num-input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
     .dilution-select {
       margin-top: 3px;
       border: 1px solid var(--ctp-surface1);
@@ -2180,8 +2197,29 @@
         { id: 'Empty_Vec', label: 'Empty vector filler', shortLabel: 'Empty filler', length_bp: 5400, stock_conc_ng_uL: 200, role: 'filler', color: '#5C677D', notes: 'Inert backbone DNA mass filler' }
       ];
 
+      var HIGHLIGHT_TOKENS = {
+        sky:     { fg: '#0047AB', bg: '#CFE6FF' },
+        orange:  { fg: '#A63200', bg: '#FFE0B2' },
+        magenta: { fg: '#9E0066', bg: '#FAD4EC' },
+        yellow:  { fg: '#593500', bg: '#FEF08A' },
+        mint:    { fg: '#005740', bg: '#C8F5E8' },
+        violet:  { fg: '#5214B8', bg: '#E4D4FF' },
+        coral:   { fg: '#9E0038', bg: '#FFD6E2' }
+      };
+      var HIGHLIGHT_MASS_COLOR = '#334155';
+
+      function makeThemeHighlightFields(bufKey, tierKeys) {
+        return {
+          dilutionColor: HIGHLIGHT_TOKENS[tierKeys[0]].fg,
+          bufferAlertColor: HIGHLIGHT_TOKENS[bufKey].fg,
+          bufferAlertBg: HIGHLIGHT_TOKENS[bufKey].bg,
+          dilutionTierColors: tierKeys.map(function (k) { return HIGHLIGHT_TOKENS[k].fg; }),
+          dilutionTierBgs: tierKeys.map(function (k) { return HIGHLIGHT_TOKENS[k].bg; })
+        };
+      }
+
       var THEME_PRESETS = {
-        viridis: {
+        viridis: Object.assign({
           id: 'viridis',
           name: 'Viridis',
           headerBg: '#440154',
@@ -2189,13 +2227,12 @@
           titleColor: '#440154',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F3F8F6',
-          borderColor: '#A7CFCB',
+          borderColor: '#3A5F5C',
           textColor: '#0F172A',
           mutedTextColor: '#1F6F6B',
-          dilutionColor: '#9E4200',
           footnoteBg: '#E6F3F0'
-        },
-        okabe_ito: {
+        }, makeThemeHighlightFields('sky', ['orange', 'magenta', 'mint', 'violet', 'yellow', 'coral'])),
+        okabe_ito: Object.assign({
           id: 'okabe_ito',
           name: 'Okabe–Ito Blue',
           headerBg: '#0072B2',
@@ -2203,13 +2240,12 @@
           titleColor: '#0072B2',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F0F7FC',
-          borderColor: '#AED3EB',
+          borderColor: '#2B5B84',
           textColor: '#0F172A',
           mutedTextColor: '#005587',
-          dilutionColor: '#A64300',
           footnoteBg: '#E3F1FA'
-        },
-        cividis: {
+        }, makeThemeHighlightFields('magenta', ['orange', 'mint', 'violet', 'yellow', 'coral', 'sky'])),
+        cividis: Object.assign({
           id: 'cividis',
           name: 'Cividis',
           headerBg: '#00204C',
@@ -2217,13 +2253,12 @@
           titleColor: '#00204C',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F4F6F9',
-          borderColor: '#B8C4D4',
+          borderColor: '#3B4D6B',
           textColor: '#0F172A',
           mutedTextColor: '#2A476E',
-          dilutionColor: '#7C5800',
           footnoteBg: '#E8EDF4'
-        },
-        plasma: {
+        }, makeThemeHighlightFields('magenta', ['yellow', 'mint', 'violet', 'orange', 'coral', 'sky'])),
+        plasma: Object.assign({
           id: 'plasma',
           name: 'Plasma',
           headerBg: '#46039F',
@@ -2231,13 +2266,12 @@
           titleColor: '#46039F',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F8F3FC',
-          borderColor: '#D2BAE8',
+          borderColor: '#583282',
           textColor: '#1A0B2E',
           mutedTextColor: '#6A00A8',
-          dilutionColor: '#A83800',
           footnoteBg: '#EFE5F9'
-        },
-        tol_teal: {
+        }, makeThemeHighlightFields('sky', ['orange', 'mint', 'yellow', 'coral', 'magenta', 'violet'])),
+        tol_teal: Object.assign({
           id: 'tol_teal',
           name: 'Paul Tol Teal',
           headerBg: '#006A71',
@@ -2245,13 +2279,12 @@
           titleColor: '#006A71',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F1F9F9',
-          borderColor: '#A9D6D9',
+          borderColor: '#275D63',
           textColor: '#0F172A',
           mutedTextColor: '#005C63',
-          dilutionColor: '#9E3B00',
           footnoteBg: '#E2F2F3'
-        },
-        batlow: {
+        }, makeThemeHighlightFields('violet', ['orange', 'magenta', 'yellow', 'sky', 'coral', 'mint'])),
+        batlow: Object.assign({
           id: 'batlow',
           name: 'Batlow',
           headerBg: '#011959',
@@ -2259,13 +2292,12 @@
           titleColor: '#011959',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F7F6F1',
-          borderColor: '#C9C8B8',
+          borderColor: '#3E5058',
           textColor: '#0F172A',
           mutedTextColor: '#1C5A62',
-          dilutionColor: '#8C4A00',
           footnoteBg: '#ECECE2'
-        },
-        tol_wine: {
+        }, makeThemeHighlightFields('sky', ['magenta', 'orange', 'mint', 'violet', 'yellow', 'coral'])),
+        tol_wine: Object.assign({
           id: 'tol_wine',
           name: 'Paul Tol Wine',
           headerBg: '#882255',
@@ -2273,13 +2305,12 @@
           titleColor: '#882255',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#FBF3F7',
-          borderColor: '#E0B8CC',
+          borderColor: '#6E2E50',
           textColor: '#2B0A1B',
           mutedTextColor: '#6B1B43',
-          dilutionColor: '#005A9C',
           footnoteBg: '#F4E4EC'
-        },
-        minimal_monochrome: {
+        }, makeThemeHighlightFields('sky', ['yellow', 'mint', 'violet', 'orange', 'coral', 'magenta'])),
+        minimal_monochrome: Object.assign({
           id: 'minimal_monochrome',
           name: 'Minimal Monochrome',
           headerBg: '#1E293B',
@@ -2287,12 +2318,11 @@
           titleColor: '#111827',
           evenRowBg: '#FFFFFF',
           oddRowBg: '#F3F4F6',
-          borderColor: '#9CA3AF',
+          borderColor: '#374151',
           textColor: '#111827',
           mutedTextColor: '#374151',
-          dilutionColor: '#111827',
           footnoteBg: '#E5E7EB'
-        }
+        }, makeThemeHighlightFields('sky', ['orange', 'magenta', 'mint', 'violet', 'yellow', 'coral']))
       };
 
       var LEGACY_THEME_MAP = {
@@ -2725,15 +2755,10 @@
       }
 
       var DILUTION_SYMBOLS = ['†', '‡', '§', '¶', '‖', '*'];
-      var EXPORT_BUFFER_ALERT_COLOR = '#0066B8';
-      var EXPORT_DILUTION_TIER_COLORS = [
-        '#B04400',
-        '#A61C81',
-        '#007355',
-        '#8A5E00',
-        '#5B21B6',
-        '#B91C4A'
-      ];
+      var EXPORT_BUFFER_ALERT_COLOR = HIGHLIGHT_TOKENS.sky.fg;
+      var EXPORT_BUFFER_ALERT_BG = HIGHLIGHT_TOKENS.sky.bg;
+      var EXPORT_DILUTION_TIER_COLORS = ['orange', 'magenta', 'mint', 'violet', 'yellow', 'coral'].map(function (k) { return HIGHLIGHT_TOKENS[k].fg; });
+      var EXPORT_DILUTION_TIER_BGS = ['orange', 'magenta', 'mint', 'violet', 'yellow', 'coral'].map(function (k) { return HIGHLIGHT_TOKENS[k].bg; });
       var STANDARD_DILUTION_TIERS = [10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000];
       var PRIMARY_BENCH_FACTORS = [2, 4, 5, 10, 20, 50, 100];
 
@@ -2878,7 +2903,7 @@
         return v.toExponential(2);
       }
 
-      function getDilutionSymbolMap(computedRows, gp) {
+      function getDilutionSymbolMap(computedRows, gp, theme) {
         var factorSet = new Set();
         computedRows.forEach(function (cr) {
           Object.keys(cr.cells).forEach(function (pid) {
@@ -2896,15 +2921,25 @@
           factors.unshift(baseD);
         }
 
+        var tierPalette = (theme && Array.isArray(theme.dilutionTierColors) && theme.dilutionTierColors.length > 0)
+          ? theme.dilutionTierColors
+          : EXPORT_DILUTION_TIER_COLORS;
+        var tierBgPalette = (theme && Array.isArray(theme.dilutionTierBgs) && theme.dilutionTierBgs.length > 0)
+          ? theme.dilutionTierBgs
+          : EXPORT_DILUTION_TIER_BGS;
+
         var byFactor = new Map();
         var colorByFactor = new Map();
+        var bgByFactor = new Map();
         var entries = [];
         factors.forEach(function (f, i) {
           var sym = i < DILUTION_SYMBOLS.length ? DILUTION_SYMBOLS[i] : ('*' + (i + 1));
-          var tierColor = EXPORT_DILUTION_TIER_COLORS[i % EXPORT_DILUTION_TIER_COLORS.length];
+          var tierColor = tierPalette[i % tierPalette.length];
+          var tierBg = tierBgPalette[i % tierBgPalette.length];
           byFactor.set(f, sym);
           colorByFactor.set(f, tierColor);
-          entries.push({ factor: f, symbol: sym, color: tierColor });
+          bgByFactor.set(f, tierBg);
+          entries.push({ factor: f, symbol: sym, color: tierColor, bg: tierBg });
         });
 
         var bufLabel = (gp && gp.bufferName) ? gp.bufferName : 'Buffer';
@@ -2916,7 +2951,7 @@
           footnoteText = entries.map(function (e) { return e.symbol + ' = 1:' + e.factor; }).join(', ') +
             ' working dilutions' + (gp && gp.optiMemCompensation ? (' (' + bufLabel + ' volume compensated)') : '');
         }
-        return { byFactor: byFactor, colorByFactor: colorByFactor, entries: entries, footnoteText: footnoteText };
+        return { byFactor: byFactor, colorByFactor: colorByFactor, bgByFactor: bgByFactor, entries: entries, footnoteText: footnoteText };
       }
 
       function solveAutoDilutionFactors(plasmidEntries, gp, rowForcedExtraUl) {
@@ -3570,7 +3605,12 @@
           });
         }
 
-        var dilMeta = getDilutionSymbolMap(computedRows, gp);
+        var theme = resolveTableTheme(style && style.theme);
+        var dilMeta = getDilutionSymbolMap(computedRows, gp, theme);
+        var bufAlertColor = theme.bufferAlertColor || EXPORT_BUFFER_ALERT_COLOR;
+        var bufAlertBg = theme.bufferAlertBg || EXPORT_BUFFER_ALERT_BG;
+        var defaultTierColor = (theme.dilutionTierColors && theme.dilutionTierColors[0]) || EXPORT_DILUTION_TIER_COLORS[0];
+        var defaultTierBg = (theme.dilutionTierBgs && theme.dilutionTierBgs[0]) || EXPORT_DILUTION_TIER_BGS[0];
         var hasAnyDilution = dilMeta.entries.length > 0;
         var baseBufUl = Number.isFinite(gp.baseOptiMemUl) ? gp.baseOptiMemUl : 50;
         var hasModifiedBuffer = false;
@@ -3585,7 +3625,8 @@
                 kind: 'opti_mem',
                 text: cr.optiMemUl.toFixed(2) + ' µL',
                 isModified: isBufModified,
-                alertColor: isBufModified ? EXPORT_BUFFER_ALERT_COLOR : null
+                alertColor: isBufModified ? bufAlertColor : null,
+                alertBg: isBufModified ? bufAlertBg : null
               };
             }
             if (col.key === 'reagent') return { kind: 'volume', text: cr.reagentUl.toFixed(2) + ' µL' };
@@ -3619,7 +3660,8 @@
               isDiluted: cell.isDiluted,
               dilutionFactor: cell.dilutionFactor,
               dilutionSymbol: sym,
-              dilutionColor: cell.isDiluted ? (dilMeta.colorByFactor.get(cell.dilutionFactor) || EXPORT_DILUTION_TIER_COLORS[0]) : null
+              dilutionColor: cell.isDiluted ? (dilMeta.colorByFactor.get(cell.dilutionFactor) || defaultTierColor) : null,
+              dilutionBg: cell.isDiluted ? (dilMeta.bgByFactor.get(cell.dilutionFactor) || defaultTierBg) : null
             };
           });
         });
@@ -3631,7 +3673,8 @@
           hasModifiedBuffer: hasModifiedBuffer,
           bufferName: gp.bufferName || 'Opti-MEM',
           baseBufferUl: baseBufUl,
-          bufferAlertColor: EXPORT_BUFFER_ALERT_COLOR,
+          bufferAlertColor: bufAlertColor,
+          bufferAlertBg: bufAlertBg,
           footnoteText: dilMeta.footnoteText,
           dilutionLegend: dilMeta.entries
         };
@@ -3676,12 +3719,15 @@
           var tds = rowCells.map(function (cell, cIdx) {
             var col = model.columns[cIdx];
             var isCellBold = col.key === 'tube' || col.key === 'condition' || (cell.kind === 'opti_mem' && cell.isModified);
+            var cellBg = (cell.kind === 'opti_mem' && cell.isModified && cell.alertBg)
+              ? cell.alertBg
+              : ((cell.kind === 'plasmid_vol' && cell.isDiluted && cell.dilutionBg) ? cell.dilutionBg : rowBg);
             var textColor = cell.kind === 'empty'
               ? theme.mutedTextColor
               : ((cell.kind === 'opti_mem' && cell.isModified) ? cell.alertColor : theme.textColor);
 
             var tdStyle = [
-              'background-color: ' + rowBg,
+              'background-color: ' + cellBg,
               'color: ' + textColor,
               'border: 1px solid ' + theme.borderColor,
               'font-family: ' + fontCss,
@@ -3694,12 +3740,13 @@
 
             var innerHtml = '';
             if (cell.kind === 'plasmid_vol') {
-              var volColor = cell.isDiluted ? (cell.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
+              var volColor = cell.isDiluted ? (cell.dilutionColor || theme.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
+              var massColor = cell.isDiluted ? HIGHLIGHT_MASS_COLOR : theme.mutedTextColor;
               var supHtml = cell.isDiluted
                 ? '<sup style="font-weight: bold; color: ' + volColor + ';">' + escapeHtml(cell.dilutionSymbol || '†') + '</sup>'
                 : '';
               var volHtml = '<strong style="font-weight: bold; color: ' + volColor + ';">' + escapeHtml(cell.volStr || '') + supHtml + '</strong>';
-              var massHtml = '<span style="font-size: ' + subFontPt + 'pt; font-weight: normal; color: ' + theme.mutedTextColor + ';">' + escapeHtml(cell.massStr || '') + '</span>';
+              var massHtml = '<span style="font-size: ' + subFontPt + 'pt; font-weight: normal; color: ' + massColor + ';">' + escapeHtml(cell.massStr || '') + '</span>';
               if (style.cellFormat === 'volume_only') {
                 innerHtml = volHtml;
               } else if (style.cellFormat === 'inline') {
@@ -3719,12 +3766,14 @@
         var footnotePartsHtml = [];
         if (model.hasAnyDilution && model.dilutionLegend && model.dilutionLegend.length > 0) {
           var legHtml = model.dilutionLegend.map(function (e) {
-            return '<strong style="font-weight: bold; color: ' + e.color + ';">' + escapeHtml(e.symbol + ' = 1:' + e.factor) + '</strong>';
+            var eBg = e.bg || EXPORT_DILUTION_TIER_BGS[0];
+            return '<strong style="display: inline-block; font-weight: bold; background-color: ' + eBg + '; color: ' + e.color + '; padding: 1px 5px; border-radius: 3px; border: 1px solid ' + theme.borderColor + ';">' + escapeHtml(e.symbol + ' = 1:' + e.factor) + '</strong>';
           }).join(', ');
           footnotePartsHtml.push(legHtml + ' working dilution' + (model.dilutionLegend.length === 1 ? '' : 's'));
         }
         if (model.hasModifiedBuffer) {
-          footnotePartsHtml.push('<strong style="font-weight: bold; color: ' + model.bufferAlertColor + ';">' + escapeHtml(model.bufferName) + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL</strong> (buffer compensated)');
+          var bufBg = model.bufferAlertBg || EXPORT_BUFFER_ALERT_BG;
+          footnotePartsHtml.push('<strong style="display: inline-block; font-weight: bold; background-color: ' + bufBg + '; color: ' + model.bufferAlertColor + '; padding: 1px 5px; border-radius: 3px; border: 1px solid ' + theme.borderColor + ';">' + escapeHtml(model.bufferName) + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL</strong> (buffer compensated)');
         }
         var footnoteRow = (footnotePartsHtml.length > 0 && model.columns.length > 0)
           ? '<tr><td colspan="' + model.columns.length + '" style="background-color: ' + theme.footnoteBg + '; color: ' + theme.mutedTextColor + '; border: 1px solid ' + theme.borderColor + '; font-family: ' + fontCss + '; font-size: ' + subFontPt + 'pt; font-weight: normal; text-align: center; vertical-align: middle; padding: ' + padCss + ';">' + footnotePartsHtml.join(' · ') + '</td></tr>'
@@ -3927,7 +3976,10 @@
           (opts.bold ? ' b="1"' : '') +
           (opts.superscript ? ' baseline="30000"' : '') +
           ' dirty="0"';
-        return '<a:r><a:rPr' + attrs + '><a:solidFill><a:srgbClr val="' + color + '"/></a:solidFill><a:latin typeface="' + fontFace + '"/><a:ea typeface="' + fontFace + '"/><a:cs typeface="' + fontFace + '"/></a:rPr><a:t>' + escapeXml(text) + '</a:t></a:r>';
+        var hlXml = opts.highlightColor
+          ? '<a:highlight><a:srgbClr val="' + stripHex(opts.highlightColor) + '"/></a:highlight>'
+          : '';
+        return '<a:r><a:rPr' + attrs + '><a:solidFill><a:srgbClr val="' + color + '"/></a:solidFill>' + hlXml + '<a:latin typeface="' + fontFace + '"/><a:ea typeface="' + fontFace + '"/><a:cs typeface="' + fontFace + '"/></a:rPr><a:t>' + escapeXml(text) + '</a:t></a:r>';
       }
 
       function ooxmlAlignCode(align) {
@@ -4056,7 +4108,7 @@
             align: col.align,
             fillColor: theme.headerBg,
             borderColor: borderColor,
-            borderPt: 0.75,
+            borderPt: 1.0,
             marginXIn: padX,
             marginYIn: padY,
             fontFace: fontFace,
@@ -4071,9 +4123,13 @@
           var rowBg = rIdx % 2 === 0 ? theme.evenRowBg : theme.oddRowBg;
           var tcsXml = rowCells.map(function (cell, cIdx) {
             var col = model.columns[cIdx];
+            var cellFill = (cell.kind === 'opti_mem' && cell.isModified && cell.alertBg)
+              ? cell.alertBg
+              : ((cell.kind === 'plasmid_vol' && cell.isDiluted && cell.dilutionBg) ? cell.dilutionBg : rowBg);
             var paras;
             if (cell.kind === 'plasmid_vol') {
-              var volColor = cell.isDiluted ? (cell.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
+              var volColor = cell.isDiluted ? (cell.dilutionColor || theme.dilutionColor || EXPORT_DILUTION_TIER_COLORS[0]) : theme.textColor;
+              var massColor = cell.isDiluted ? HIGHLIGHT_MASS_COLOR : theme.mutedTextColor;
               var line1 = [{ text: cell.volStr || '', fontFace: fontFace, fontSize: fontPt, bold: true, color: volColor }];
               if (cell.isDiluted) {
                 line1.push({ text: cell.dilutionSymbol || '†', fontFace: fontFace, fontSize: fontPt, bold: true, superscript: true, color: volColor });
@@ -4081,10 +4137,10 @@
               if (style.cellFormat === 'volume_only' || !cell.massStr) {
                 paras = [line1];
               } else if (style.cellFormat === 'inline') {
-                line1.push({ text: ' ' + cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: theme.mutedTextColor });
+                line1.push({ text: ' ' + cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: massColor });
                 paras = [line1];
               } else {
-                paras = [line1, [{ text: cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: theme.mutedTextColor }]];
+                paras = [line1, [{ text: cell.massStr, fontFace: fontFace, fontSize: subFontPt, bold: false, color: massColor }]];
               }
             } else {
               var isCellBold = col.key === 'tube' || col.key === 'condition' || (cell.kind === 'opti_mem' && cell.isModified);
@@ -4095,9 +4151,9 @@
             }
             return ooxmlTableCell(paras, {
               align: col.align,
-              fillColor: rowBg,
+              fillColor: cellFill,
               borderColor: borderColor,
-              borderPt: 0.5,
+              borderPt: 0.75,
               marginXIn: padX,
               marginYIn: padY,
               fontFace: fontFace,
@@ -4112,12 +4168,12 @@
         if (model.hasAnyDilution && model.dilutionLegend && model.dilutionLegend.length > 0) {
           model.dilutionLegend.forEach(function (e, ei) {
             if (ei > 0) footerRuns.push({ text: ', ', color: theme.mutedTextColor });
-            footerRuns.push({ text: e.symbol + ' = 1:' + e.factor, bold: true, color: e.color });
+            footerRuns.push({ text: ' ' + e.symbol + ' = 1:' + e.factor + ' ', bold: true, color: e.color, highlightColor: e.bg });
           });
           footerRuns.push({ text: ' working dilution' + (model.dilutionLegend.length === 1 ? '' : 's') + '   |   ', color: theme.mutedTextColor });
         }
         if (model.hasModifiedBuffer) {
-          footerRuns.push({ text: model.bufferName + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL', bold: true, color: model.bufferAlertColor });
+          footerRuns.push({ text: ' ' + model.bufferName + ' ≠ ' + model.baseBufferUl.toFixed(2) + ' µL ', bold: true, color: model.bufferAlertColor, highlightColor: model.bufferAlertBg });
           footerRuns.push({ text: ' (buffer compensated)   |   ', color: theme.mutedTextColor });
         }
         var dupSummaryStr = gp.autoTransferVol
@@ -4158,14 +4214,14 @@
 
         var plateHdrTcs = [''].concat(Array.from({ length: plateFmt.cols }, function (_, i) { return String(i + 1); })).map(function (lbl) {
           return ooxmlTableCell([[{ text: lbl, fontFace: fontFace, fontSize: 8.5, bold: true, color: theme.headerText }]], {
-            align: 'center', fillColor: theme.headerBg, borderColor: borderColor, borderPt: 0.5, marginXIn: 0.02, marginYIn: 0.02, fontFace: fontFace, fontSize: 8.5
+            align: 'center', fillColor: theme.headerBg, borderColor: borderColor, borderPt: 0.75, marginXIn: 0.02, marginYIn: 0.02, fontFace: fontFace, fontSize: 8.5
           });
         }).join('');
         plateRowsXml += '<a:tr h="' + pRowH + '">' + plateHdrTcs + '</a:tr>';
 
         plateRowLetters.forEach(function (letter) {
           var rowTcs = [ooxmlTableCell([[{ text: letter, fontFace: fontFace, fontSize: 8.5, bold: true, color: theme.headerText }]], {
-            align: 'center', fillColor: theme.headerBg, borderColor: borderColor, borderPt: 0.5, marginXIn: 0.02, marginYIn: 0.02, fontFace: fontFace, fontSize: 8.5
+            align: 'center', fillColor: theme.headerBg, borderColor: borderColor, borderPt: 0.75, marginXIn: 0.02, marginYIn: 0.02, fontFace: fontFace, fontSize: 8.5
           })];
           for (var c = 1; c <= plateFmt.cols; c++) {
             var wid = letter + c;
@@ -4174,11 +4230,11 @@
               var wellFill = hit.row.color || '#0072B2';
               var wellInk = stripHex(getContrastTextColor(wellFill));
               rowTcs.push(ooxmlTableCell([[{ text: hit.row.tube, fontFace: fontFace, fontSize: 8, bold: true, color: wellInk }]], {
-                align: 'center', fillColor: wellFill, borderColor: borderColor, borderPt: 0.5, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
+                align: 'center', fillColor: wellFill, borderColor: borderColor, borderPt: 0.75, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
               }));
             } else {
               rowTcs.push(ooxmlTableCell([[{ text: '', fontFace: fontFace, fontSize: 8, color: '94A3B8' }]], {
-                align: 'center', fillColor: 'F8FAFC', borderColor: borderColor, borderPt: 0.5, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
+                align: 'center', fillColor: 'F8FAFC', borderColor: borderColor, borderPt: 0.75, marginXIn: 0.01, marginYIn: 0.01, fontFace: fontFace, fontSize: 8
               }));
             }
           }
@@ -4222,7 +4278,12 @@
             return ooxmlTableCell([[{ text: h, fontFace: fontFace, fontSize: 8, bold: true, color: theme.headerText }]], { align: 'center', fillColor: theme.headerBg, borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.03, fontFace: fontFace, fontSize: 8 });
           }).join('');
           var prepRowsXml = '<a:tr h="' + inToEmu(0.32) + '">' + prepHdr + '</a:tr>';
+          var slide2DilMeta = getDilutionSymbolMap(computedRows, gp, theme);
+          var slide2TierColors = slide2DilMeta.colorByFactor;
+          var slide2TierBgs = slide2DilMeta.bgByFactor;
           prepItems.forEach(function (item) {
+            var tierColor = slide2TierColors.get(item.dilutionFactor) || item.color || theme.textColor;
+            var tierBg = slide2TierBgs.get(item.dilutionFactor) || 'FFFFFF';
             var tierTxt = (item.symbol ? item.symbol + ' ' : '') + item.plasmidId + ' (1:' + item.dilutionFactor + ')';
             var neededParas = [[{ text: item.totalDilutedVolNeededUl.toFixed(2) + ' µL', fontFace: fontFace, fontSize: 8, color: theme.textColor }]];
             if (item.downstreamVolNeededUl > 0) {
@@ -4241,7 +4302,7 @@
               });
             }
             var pTcs = [
-              ooxmlTableCell([[{ text: tierTxt, fontFace: fontFace, fontSize: 8, bold: true, color: item.color || theme.textColor }]], { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
+              ooxmlTableCell([[{ text: tierTxt, fontFace: fontFace, fontSize: 8, bold: true, color: tierColor }]], { align: 'left', fillColor: tierBg, borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell([[{ text: item.stockConcNgUl + ' -> ' + formatConc(item.workingConcNgUl) + ' ng/µL', fontFace: fontFace, fontSize: 8, color: theme.textColor }]], { align: 'center', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell(neededParas, { align: 'center', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.03, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
               ooxmlTableCell(recipeParas, { align: 'left', fillColor: 'FFFFFF', borderColor: borderColor, marginXIn: 0.04, marginYIn: 0.02, fontFace: fontFace, fontSize: 8 }),
@@ -5788,6 +5849,10 @@
         return state.activePlasmidIds.map(function (id) { return map.get(id); }).filter(Boolean);
       }
 
+      function ratioWidthCh(val) {
+        return (Math.max(3, String(val == null ? '' : val).length) + 1.2).toFixed(1) + 'ch';
+      }
+
       function renderModeConfigHtml(cr) {
         var r = cr.row;
         var gp = state.globalParams;
@@ -5830,9 +5895,10 @@
               '<button type="button" class="ratio-pill-btn" data-row-uid="' + escapeHtml(r.uid) + '" data-toggle-plasmid-c="remove" title="Remove 3rd plasmid" style="padding:1px 5px;color:var(--ctp-red);">×</button>'
             : '<button type="button" class="ratio-pill-btn" data-row-uid="' + escapeHtml(r.uid) + '" data-toggle-plasmid-c="add" title="Add a 3rd co-expressed plasmid (A + B + C)">+ 3rd</button>';
 
+          var ratioCVal = r.ratioC != null ? r.ratioC : 1;
           var ratioCInput = hasC
             ? '<span style="color:var(--ctp-subtext0);font-weight:700;">:</span>' +
-              '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioC" value="' + (r.ratioC != null ? r.ratioC : 1) + '" style="width:36px;text-align:center;">'
+              '<input type="number" step="any" min="0" class="ctl-input mono ratio-num-input" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioC" value="' + ratioCVal + '" style="width:' + ratioWidthCh(ratioCVal) + ';">'
             : '';
 
           var extraMassControl = '';
@@ -5863,9 +5929,9 @@
             '<select class="cell-select" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="plasmidB" style="font-size:11px;padding:2px 4px;">' + pB + '</select>' +
             plasmidCBlock +
             '<div style="display:inline-flex;align-items:center;gap:2px;background:var(--ctp-surface0);border:1px solid var(--ctp-surface1);border-radius:5px;padding:2px 4px;">' +
-              '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioA" value="' + r.ratioA + '" style="width:36px;text-align:center;">' +
+              '<input type="number" step="any" min="0" class="ctl-input mono ratio-num-input" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioA" value="' + r.ratioA + '" style="width:' + ratioWidthCh(r.ratioA) + ';">' +
               '<span style="color:var(--ctp-subtext0);font-weight:700;">:</span>' +
-              '<input type="number" step="0.1" min="0" class="ctl-input mono" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioB" value="' + r.ratioB + '" style="width:36px;text-align:center;">' +
+              '<input type="number" step="any" min="0" class="ctl-input mono ratio-num-input" data-row-uid="' + escapeHtml(r.uid) + '" data-row-field="ratioB" value="' + r.ratioB + '" style="width:' + ratioWidthCh(r.ratioB) + ';">' +
               ratioCInput +
             '</div>' + extraMassControl + '</div>' +
             '<div class="ratio-pills">' + quickPills + '</div>' +
@@ -6979,8 +7045,9 @@
 
         if (field === 'singleMassPerWellNg' || field === 'anchorMassPerWellNg' || field === 'fixedExprMassPerWellNg' || field === 'ratioA' || field === 'ratioB' || field === 'ratioC') {
           row[field] = parseFloat(el.value) || 0;
-          // Clear quick ratio button highlight cleanly if manually edited
+          // Auto-expand ratio box & update quick ratio pill highlight live without stealing focus
           if (field === 'ratioA' || field === 'ratioB' || field === 'ratioC') {
+            el.style.width = ratioWidthCh(el.value);
             var tr = el.closest('tr');
             if (tr) {
               var curRatioKey = row.plasmidC ? (row.ratioA + ':' + row.ratioB + ':' + row.ratioC) : (row.ratioA + ':' + row.ratioB);
